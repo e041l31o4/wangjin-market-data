@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "feedKind": "public_official_presale",
   "source": "https://plvr.land.moi.gov.tw/DownloadOpenData",
-  "sourceDataUpdatedAt": "2026-11-12",
+  "sourceDataUpdatedAt": "2026-11-22",
   "totalProjects": 386,
   "matchedPriceProjects": 63,
-  "includedTransactionCount": 1067,
+  "includedTransactionCount": 1114,
   "importantNotes": [
     "價格為已收錄且可追溯的預售成交樣本，不是全案完整成交紀錄。",
     "依官方案名與行政區配對；不等同基地或座標逐案核實。",
@@ -1728,7 +1728,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 17,
+      "sourceRecordCount": 19,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市楠梓區大學西路"
@@ -1737,19 +1737,19 @@
         "以學MDT"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 17,
+      "officialIdentityCount": 19,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 17,
-      "latestTransactionDate": "2026-09-19",
-      "latestUnitPriceWanPing": 36.47,
-      "averageUnitPriceWanPing": 38.62,
+      "transactionCount": 19,
+      "latestTransactionDate": "2026-10-04",
+      "latestUnitPriceWanPing": 36.55,
+      "averageUnitPriceWanPing": 38.44,
       "minUnitPriceWanPing": 36.47,
       "maxUnitPriceWanPing": 42.22,
-      "latestDayMinUnitPriceWanPing": 36.47,
-      "latestDayMaxUnitPriceWanPing": 36.47
+      "latestDayMinUnitPriceWanPing": 36.55,
+      "latestDayMaxUnitPriceWanPing": 37.32
     },
     {
       "projectId": "60",
@@ -1761,7 +1761,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 46,
+      "sourceRecordCount": 48,
       "excludedRecordCount": 2,
       "officialLocations": [
         "高雄市楠梓區惠正街128號旁"
@@ -1770,19 +1770,19 @@
         "遠雄蘴靚"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 44,
+      "officialIdentityCount": 46,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 44,
-      "latestTransactionDate": "2026-09-30",
-      "latestUnitPriceWanPing": 39.81,
-      "averageUnitPriceWanPing": 44.56,
+      "transactionCount": 46,
+      "latestTransactionDate": "2026-10-08",
+      "latestUnitPriceWanPing": 40.09,
+      "averageUnitPriceWanPing": 44.34,
       "minUnitPriceWanPing": 38.15,
       "maxUnitPriceWanPing": 52.97,
-      "latestDayMinUnitPriceWanPing": 39.81,
-      "latestDayMaxUnitPriceWanPing": 39.81
+      "latestDayMinUnitPriceWanPing": 40.09,
+      "latestDayMaxUnitPriceWanPing": 40.09
     },
     {
       "projectId": "61",
@@ -2585,7 +2585,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 10,
+      "sourceRecordCount": 12,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市左營區華夏路"
@@ -2594,19 +2594,19 @@
         "鑫高鐵Ⅲ"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 10,
+      "officialIdentityCount": 12,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 10,
-      "latestTransactionDate": "2026-09-30",
-      "latestUnitPriceWanPing": 30.96,
-      "averageUnitPriceWanPing": 33.18,
-      "minUnitPriceWanPing": 29.09,
+      "transactionCount": 12,
+      "latestTransactionDate": "2026-10-02",
+      "latestUnitPriceWanPing": 27.56,
+      "averageUnitPriceWanPing": 32.17,
+      "minUnitPriceWanPing": 26.7,
       "maxUnitPriceWanPing": 38.09,
-      "latestDayMinUnitPriceWanPing": 30.96,
-      "latestDayMaxUnitPriceWanPing": 30.96
+      "latestDayMinUnitPriceWanPing": 26.7,
+      "latestDayMaxUnitPriceWanPing": 27.56
     },
     {
       "projectId": "89",
@@ -2862,8 +2862,8 @@
       "transactionKind": "預售屋",
       "matchingRule": null,
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 18,
-      "excludedRecordCount": 18,
+      "sourceRecordCount": 21,
+      "excludedRecordCount": 21,
       "officialLocations": [],
       "officialNames": [],
       "approvedAliasNames": [],
@@ -3545,7 +3545,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 2,
+      "sourceRecordCount": 3,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市鼓山區美術東六街"
@@ -3554,19 +3554,19 @@
         "耀美術"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 2,
+      "officialIdentityCount": 3,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 2,
-      "latestTransactionDate": "2026-03-10",
-      "latestUnitPriceWanPing": 57.14,
-      "averageUnitPriceWanPing": 57.87,
-      "minUnitPriceWanPing": 57.14,
+      "transactionCount": 3,
+      "latestTransactionDate": "2026-10-01",
+      "latestUnitPriceWanPing": 55.93,
+      "averageUnitPriceWanPing": 57.22,
+      "minUnitPriceWanPing": 55.93,
       "maxUnitPriceWanPing": 58.59,
-      "latestDayMinUnitPriceWanPing": 57.14,
-      "latestDayMaxUnitPriceWanPing": 57.14
+      "latestDayMinUnitPriceWanPing": 55.93,
+      "latestDayMaxUnitPriceWanPing": 55.93
     },
     {
       "projectId": "121",
@@ -3640,7 +3640,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 65,
+      "sourceRecordCount": 67,
       "excludedRecordCount": 2,
       "officialLocations": [
         "高雄市鼓山區龍中段194地號"
@@ -3649,19 +3649,19 @@
         "國揚鉑御"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 63,
+      "officialIdentityCount": 65,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 63,
-      "latestTransactionDate": "2026-09-28",
-      "latestUnitPriceWanPing": 65.58,
-      "averageUnitPriceWanPing": 68.47,
+      "transactionCount": 65,
+      "latestTransactionDate": "2026-10-04",
+      "latestUnitPriceWanPing": 73.88,
+      "averageUnitPriceWanPing": 68.53,
       "minUnitPriceWanPing": 60.39,
       "maxUnitPriceWanPing": 92.18,
-      "latestDayMinUnitPriceWanPing": 65.58,
-      "latestDayMaxUnitPriceWanPing": 70.37
+      "latestDayMinUnitPriceWanPing": 73.88,
+      "latestDayMaxUnitPriceWanPing": 73.88
     },
     {
       "projectId": "124",
@@ -3706,7 +3706,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 3,
+      "sourceRecordCount": 4,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市鼓山區龍中段215、216地號"
@@ -3715,19 +3715,19 @@
         "友眾16青砥"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 3,
+      "officialIdentityCount": 4,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 3,
-      "latestTransactionDate": "2026-07-27",
-      "latestUnitPriceWanPing": 58.6,
-      "averageUnitPriceWanPing": 60.48,
+      "transactionCount": 4,
+      "latestTransactionDate": "2026-10-08",
+      "latestUnitPriceWanPing": 64.77,
+      "averageUnitPriceWanPing": 61.55,
       "minUnitPriceWanPing": 58.6,
-      "maxUnitPriceWanPing": 62.76,
-      "latestDayMinUnitPriceWanPing": 58.6,
-      "latestDayMaxUnitPriceWanPing": 58.6
+      "maxUnitPriceWanPing": 64.77,
+      "latestDayMinUnitPriceWanPing": 64.77,
+      "latestDayMaxUnitPriceWanPing": 64.77
     },
     {
       "projectId": "126",
@@ -4580,7 +4580,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 22,
+      "sourceRecordCount": 23,
       "excludedRecordCount": 1,
       "officialLocations": [
         "高雄市三民區九如一路"
@@ -4591,19 +4591,19 @@
       "approvedAliasNames": [
         "遠雄峰蘊"
       ],
-      "officialIdentityCount": 21,
+      "officialIdentityCount": 22,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 21,
-      "latestTransactionDate": "2026-09-21",
-      "latestUnitPriceWanPing": 49.21,
-      "averageUnitPriceWanPing": 47.46,
+      "transactionCount": 22,
+      "latestTransactionDate": "2026-10-04",
+      "latestUnitPriceWanPing": 48.16,
+      "averageUnitPriceWanPing": 47.5,
       "minUnitPriceWanPing": 41.61,
       "maxUnitPriceWanPing": 51.11,
-      "latestDayMinUnitPriceWanPing": 49.21,
-      "latestDayMaxUnitPriceWanPing": 49.21
+      "latestDayMinUnitPriceWanPing": 48.16,
+      "latestDayMaxUnitPriceWanPing": 48.16
     },
     {
       "projectId": "156",
@@ -4745,7 +4745,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 16,
+      "sourceRecordCount": 17,
       "excludedRecordCount": 1,
       "officialLocations": [
         "高雄市三民區九如三路"
@@ -4754,19 +4754,19 @@
         "遠雄沐蘊"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 15,
+      "officialIdentityCount": 16,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 15,
-      "latestTransactionDate": "2026-09-16",
-      "latestUnitPriceWanPing": 52.96,
-      "averageUnitPriceWanPing": 53.33,
+      "transactionCount": 16,
+      "latestTransactionDate": "2026-10-08",
+      "latestUnitPriceWanPing": 52.91,
+      "averageUnitPriceWanPing": 53.3,
       "minUnitPriceWanPing": 50.55,
       "maxUnitPriceWanPing": 55.08,
-      "latestDayMinUnitPriceWanPing": 52.96,
-      "latestDayMaxUnitPriceWanPing": 52.96
+      "latestDayMinUnitPriceWanPing": 52.91,
+      "latestDayMaxUnitPriceWanPing": 52.91
     },
     {
       "projectId": "161",
@@ -4778,7 +4778,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 18,
+      "sourceRecordCount": 20,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市三民區中華二路157巷"
@@ -4789,19 +4789,19 @@
       "approvedAliasNames": [
         "善寬UNI"
       ],
-      "officialIdentityCount": 18,
+      "officialIdentityCount": 20,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 18,
-      "latestTransactionDate": "2026-09-10",
-      "latestUnitPriceWanPing": 52.23,
-      "averageUnitPriceWanPing": 48.74,
+      "transactionCount": 20,
+      "latestTransactionDate": "2026-10-10",
+      "latestUnitPriceWanPing": 45.0,
+      "averageUnitPriceWanPing": 48.38,
       "minUnitPriceWanPing": 43.93,
       "maxUnitPriceWanPing": 52.23,
-      "latestDayMinUnitPriceWanPing": 52.23,
-      "latestDayMaxUnitPriceWanPing": 52.23
+      "latestDayMinUnitPriceWanPing": 45.0,
+      "latestDayMaxUnitPriceWanPing": 45.0
     },
     {
       "projectId": "162",
@@ -4904,7 +4904,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 50,
+      "sourceRecordCount": 51,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市三民區鼎山街"
@@ -4913,19 +4913,19 @@
         "和築豐彩"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 50,
+      "officialIdentityCount": 51,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 50,
-      "latestTransactionDate": "2026-09-24",
-      "latestUnitPriceWanPing": 38.03,
-      "averageUnitPriceWanPing": 38.69,
+      "transactionCount": 51,
+      "latestTransactionDate": "2026-10-08",
+      "latestUnitPriceWanPing": 37.21,
+      "averageUnitPriceWanPing": 38.66,
       "minUnitPriceWanPing": 35.3,
       "maxUnitPriceWanPing": 48.1,
-      "latestDayMinUnitPriceWanPing": 38.03,
-      "latestDayMaxUnitPriceWanPing": 48.1
+      "latestDayMinUnitPriceWanPing": 37.21,
+      "latestDayMaxUnitPriceWanPing": 37.21
     },
     {
       "projectId": "166",
@@ -4937,7 +4937,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 60,
+      "sourceRecordCount": 62,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市三民區明誠一路鼎山街202巷口"
@@ -4946,19 +4946,19 @@
         "國泰明誠"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 60,
+      "officialIdentityCount": 62,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 60,
-      "latestTransactionDate": "2026-09-19",
-      "latestUnitPriceWanPing": 50.34,
-      "averageUnitPriceWanPing": 51.55,
+      "transactionCount": 62,
+      "latestTransactionDate": "2026-10-07",
+      "latestUnitPriceWanPing": 51.28,
+      "averageUnitPriceWanPing": 51.56,
       "minUnitPriceWanPing": 47.03,
       "maxUnitPriceWanPing": 53.79,
-      "latestDayMinUnitPriceWanPing": 50.34,
-      "latestDayMaxUnitPriceWanPing": 50.34
+      "latestDayMinUnitPriceWanPing": 51.28,
+      "latestDayMaxUnitPriceWanPing": 51.28
     },
     {
       "projectId": "167",
@@ -5036,7 +5036,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 24,
+      "sourceRecordCount": 26,
       "excludedRecordCount": 2,
       "officialLocations": [
         "高雄市三民區遼寧三街"
@@ -5045,19 +5045,19 @@
         "中川月亮灣"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 22,
+      "officialIdentityCount": 24,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 22,
-      "latestTransactionDate": "2026-09-19",
-      "latestUnitPriceWanPing": 46.44,
-      "averageUnitPriceWanPing": 45.96,
+      "transactionCount": 24,
+      "latestTransactionDate": "2026-10-07",
+      "latestUnitPriceWanPing": 46.8,
+      "averageUnitPriceWanPing": 46.03,
       "minUnitPriceWanPing": 42.38,
       "maxUnitPriceWanPing": 50.07,
-      "latestDayMinUnitPriceWanPing": 46.44,
-      "latestDayMaxUnitPriceWanPing": 46.44
+      "latestDayMinUnitPriceWanPing": 46.8,
+      "latestDayMaxUnitPriceWanPing": 46.8
     },
     {
       "projectId": "170",
@@ -5156,7 +5156,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 10,
+      "sourceRecordCount": 11,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市三民區德勝街、德旺街"
@@ -5165,19 +5165,19 @@
         "慶旺美都高峰會"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 10,
+      "officialIdentityCount": 11,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 10,
-      "latestTransactionDate": "2026-09-26",
-      "latestUnitPriceWanPing": 47.07,
-      "averageUnitPriceWanPing": 46.78,
+      "transactionCount": 11,
+      "latestTransactionDate": "2026-10-09",
+      "latestUnitPriceWanPing": 45.99,
+      "averageUnitPriceWanPing": 46.71,
       "minUnitPriceWanPing": 42.11,
       "maxUnitPriceWanPing": 49.15,
-      "latestDayMinUnitPriceWanPing": 47.07,
-      "latestDayMaxUnitPriceWanPing": 47.07
+      "latestDayMinUnitPriceWanPing": 45.99,
+      "latestDayMaxUnitPriceWanPing": 45.99
     },
     {
       "projectId": "174",
@@ -6299,7 +6299,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 25,
+      "sourceRecordCount": 26,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市苓雅區泉州街"
@@ -6308,19 +6308,19 @@
         "文化星匯"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 25,
+      "officialIdentityCount": 26,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 25,
-      "latestTransactionDate": "2026-09-28",
-      "latestUnitPriceWanPing": 47.83,
-      "averageUnitPriceWanPing": 47.18,
+      "transactionCount": 26,
+      "latestTransactionDate": "2026-10-07",
+      "latestUnitPriceWanPing": 46.07,
+      "averageUnitPriceWanPing": 47.14,
       "minUnitPriceWanPing": 44.09,
       "maxUnitPriceWanPing": 50.36,
-      "latestDayMinUnitPriceWanPing": 47.83,
-      "latestDayMaxUnitPriceWanPing": 47.83
+      "latestDayMinUnitPriceWanPing": 46.07,
+      "latestDayMaxUnitPriceWanPing": 46.07
     },
     {
       "projectId": "213",
@@ -6456,7 +6456,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 1,
+      "sourceRecordCount": 3,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市苓雅區四維四路"
@@ -6465,19 +6465,19 @@
         "亞灣匯"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 1,
+      "officialIdentityCount": 3,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 1,
-      "latestTransactionDate": "2026-09-01",
-      "latestUnitPriceWanPing": 50.9,
-      "averageUnitPriceWanPing": 50.9,
-      "minUnitPriceWanPing": 50.9,
+      "transactionCount": 3,
+      "latestTransactionDate": "2026-10-08",
+      "latestUnitPriceWanPing": 48.13,
+      "averageUnitPriceWanPing": 49.71,
+      "minUnitPriceWanPing": 48.13,
       "maxUnitPriceWanPing": 50.9,
-      "latestDayMinUnitPriceWanPing": 50.9,
-      "latestDayMaxUnitPriceWanPing": 50.9
+      "latestDayMinUnitPriceWanPing": 48.13,
+      "latestDayMaxUnitPriceWanPing": 50.1
     },
     {
       "projectId": "218",
@@ -6737,7 +6737,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 15,
+      "sourceRecordCount": 19,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市前金區五福三路"
@@ -6746,19 +6746,19 @@
         "星峰匯"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 15,
+      "officialIdentityCount": 19,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 15,
-      "latestTransactionDate": "2026-09-18",
-      "latestUnitPriceWanPing": 56.06,
-      "averageUnitPriceWanPing": 52.8,
+      "transactionCount": 19,
+      "latestTransactionDate": "2026-10-09",
+      "latestUnitPriceWanPing": 55.94,
+      "averageUnitPriceWanPing": 52.86,
       "minUnitPriceWanPing": 47.88,
       "maxUnitPriceWanPing": 57.25,
-      "latestDayMinUnitPriceWanPing": 56.06,
-      "latestDayMaxUnitPriceWanPing": 56.06
+      "latestDayMinUnitPriceWanPing": 55.94,
+      "latestDayMaxUnitPriceWanPing": 55.94
     },
     {
       "projectId": "227",
@@ -7747,7 +7747,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 262,
+      "sourceRecordCount": 278,
       "excludedRecordCount": 14,
       "officialLocations": [
         "高雄市前鎮區經貿段五小段8地號"
@@ -7756,19 +7756,19 @@
         "亞灣205"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 248,
+      "officialIdentityCount": 264,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 248,
-      "latestTransactionDate": "2026-09-30",
-      "latestUnitPriceWanPing": 43.33,
-      "averageUnitPriceWanPing": 39.23,
+      "transactionCount": 264,
+      "latestTransactionDate": "2026-10-10",
+      "latestUnitPriceWanPing": 38.77,
+      "averageUnitPriceWanPing": 39.37,
       "minUnitPriceWanPing": 35.5,
       "maxUnitPriceWanPing": 45.47,
-      "latestDayMinUnitPriceWanPing": 43.33,
-      "latestDayMaxUnitPriceWanPing": 43.33
+      "latestDayMinUnitPriceWanPing": 38.77,
+      "latestDayMaxUnitPriceWanPing": 39.61
     },
     {
       "projectId": "261",
@@ -9532,7 +9532,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 9,
+      "sourceRecordCount": 10,
       "excludedRecordCount": 0,
       "officialLocations": [
         "高雄市鳳山區中安路"
@@ -9541,19 +9541,19 @@
         "花町院"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 9,
+      "officialIdentityCount": 10,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 9,
-      "latestTransactionDate": "2026-09-05",
-      "latestUnitPriceWanPing": 33.25,
-      "averageUnitPriceWanPing": 32.4,
-      "minUnitPriceWanPing": 31.27,
+      "transactionCount": 10,
+      "latestTransactionDate": "2026-10-03",
+      "latestUnitPriceWanPing": 28.92,
+      "averageUnitPriceWanPing": 32.05,
+      "minUnitPriceWanPing": 28.92,
       "maxUnitPriceWanPing": 33.25,
-      "latestDayMinUnitPriceWanPing": 33.25,
-      "latestDayMaxUnitPriceWanPing": 33.25
+      "latestDayMinUnitPriceWanPing": 28.92,
+      "latestDayMaxUnitPriceWanPing": 28.92
     },
     {
       "projectId": "322",
@@ -9627,7 +9627,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 8,
+      "sourceRecordCount": 10,
       "excludedRecordCount": 3,
       "officialLocations": [
         "高雄市鳳山區頂庄路 復華一街路口"
@@ -9636,19 +9636,19 @@
         "吉隆森暘"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 5,
+      "officialIdentityCount": 7,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 5,
-      "latestTransactionDate": "2026-08-29",
-      "latestUnitPriceWanPing": 31.81,
-      "averageUnitPriceWanPing": 30.75,
+      "transactionCount": 7,
+      "latestTransactionDate": "2026-10-10",
+      "latestUnitPriceWanPing": 30.0,
+      "averageUnitPriceWanPing": 30.54,
       "minUnitPriceWanPing": 29.94,
       "maxUnitPriceWanPing": 31.81,
-      "latestDayMinUnitPriceWanPing": 31.81,
-      "latestDayMaxUnitPriceWanPing": 31.81
+      "latestDayMinUnitPriceWanPing": 30.0,
+      "latestDayMaxUnitPriceWanPing": 30.0
     },
     {
       "projectId": "325",
@@ -10890,7 +10890,7 @@
       "transactionKind": "預售屋",
       "matchingRule": "official_presale_name_district_v1",
       "developerFirstSaleVerified": false,
-      "sourceRecordCount": 11,
+      "sourceRecordCount": 12,
       "excludedRecordCount": 3,
       "officialLocations": [
         "高雄市仁武區赤仁路62巷"
@@ -10899,19 +10899,19 @@
         "佳鋐雄湛"
       ],
       "approvedAliasNames": [],
-      "officialIdentityCount": 8,
+      "officialIdentityCount": 9,
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "transactionSource": "內政部實價登錄預售屋（官方案名與行政區配對）",
       "verifiedOn": null,
       "reviewedBy": null,
-      "transactionCount": 8,
-      "latestTransactionDate": "2026-09-29",
-      "latestUnitPriceWanPing": 33.3,
-      "averageUnitPriceWanPing": 32.53,
+      "transactionCount": 9,
+      "latestTransactionDate": "2026-10-05",
+      "latestUnitPriceWanPing": 33.08,
+      "averageUnitPriceWanPing": 32.59,
       "minUnitPriceWanPing": 31.45,
       "maxUnitPriceWanPing": 33.81,
-      "latestDayMinUnitPriceWanPing": 33.3,
-      "latestDayMaxUnitPriceWanPing": 33.3
+      "latestDayMinUnitPriceWanPing": 33.08,
+      "latestDayMaxUnitPriceWanPing": 33.08
     },
     {
       "projectId": "368",

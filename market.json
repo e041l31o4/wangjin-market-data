@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-11-22",
   "year": 2026,
   "period": "2026年官方已收集揭露批次（非全年完整統計；已涵蓋交易月份：2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-06, 2026-07, 2026-08, 2026-09, 2026-10）",
   "sourceLabel": "內政部不動產交易實價登錄 Open Data（高雄住宅大樓、住家用、排除部分特殊交易）",
@@ -42,100 +42,100 @@
       "year": 2026,
       "district": "三民區",
       "category": "成屋",
-      "count": 921,
-      "totalPriceWan": 1161568.5,
-      "totalAreaPing": 35717.3924,
-      "avgUnitPriceWanPing": 32.521
+      "count": 956,
+      "totalPriceWan": 1200548.525,
+      "totalAreaPing": 37005.2408,
+      "avgUnitPriceWanPing": 32.443
     },
     {
       "year": 2026,
       "district": "三民區",
       "category": "預售屋",
-      "count": 236,
-      "totalPriceWan": 411840.045,
-      "totalAreaPing": 8648.3483,
-      "avgUnitPriceWanPing": 47.621
+      "count": 247,
+      "totalPriceWan": 429158.044,
+      "totalAreaPing": 9018.0698,
+      "avgUnitPriceWanPing": 47.589
     },
     {
       "year": 2026,
       "district": "仁武區",
       "category": "成屋",
-      "count": 235,
-      "totalPriceWan": 288112.928,
-      "totalAreaPing": 9685.1943,
-      "avgUnitPriceWanPing": 29.748
+      "count": 251,
+      "totalPriceWan": 306078.932,
+      "totalAreaPing": 10266.3422,
+      "avgUnitPriceWanPing": 29.814
     },
     {
       "year": 2026,
       "district": "仁武區",
       "category": "預售屋",
-      "count": 71,
-      "totalPriceWan": 71141.003,
-      "totalAreaPing": 2192.2872,
-      "avgUnitPriceWanPing": 32.451
+      "count": 72,
+      "totalPriceWan": 72296.003,
+      "totalAreaPing": 2227.1987,
+      "avgUnitPriceWanPing": 32.461
     },
     {
       "year": 2026,
       "district": "前金區",
       "category": "成屋",
-      "count": 134,
-      "totalPriceWan": 145564.929,
-      "totalAreaPing": 4906.1448,
-      "avgUnitPriceWanPing": 29.67
+      "count": 138,
+      "totalPriceWan": 152709.931,
+      "totalAreaPing": 5164.5494,
+      "avgUnitPriceWanPing": 29.569
     },
     {
       "year": 2026,
       "district": "前金區",
       "category": "預售屋",
-      "count": 25,
-      "totalPriceWan": 44334.001,
-      "totalAreaPing": 869.9689,
-      "avgUnitPriceWanPing": 50.96
+      "count": 29,
+      "totalPriceWan": 52749.004,
+      "totalAreaPing": 1028.3851,
+      "avgUnitPriceWanPing": 51.293
     },
     {
       "year": 2026,
       "district": "前鎮區",
       "category": "成屋",
-      "count": 334,
-      "totalPriceWan": 502600.83,
-      "totalAreaPing": 15219.6982,
-      "avgUnitPriceWanPing": 33.023
+      "count": 352,
+      "totalPriceWan": 529769.858,
+      "totalAreaPing": 16070.6761,
+      "avgUnitPriceWanPing": 32.965
     },
     {
       "year": 2026,
       "district": "前鎮區",
       "category": "預售屋",
-      "count": 288,
-      "totalPriceWan": 338816.955,
-      "totalAreaPing": 8774.2125,
-      "avgUnitPriceWanPing": 38.615
+      "count": 304,
+      "totalPriceWan": 358230.963,
+      "totalAreaPing": 9242.6882,
+      "avgUnitPriceWanPing": 38.758
     },
     {
       "year": 2026,
       "district": "大寮區",
       "category": "成屋",
-      "count": 64,
-      "totalPriceWan": 42064.479,
-      "totalAreaPing": 2342.2939,
-      "avgUnitPriceWanPing": 17.959
+      "count": 67,
+      "totalPriceWan": 45207.475,
+      "totalAreaPing": 2492.6576,
+      "avgUnitPriceWanPing": 18.136
     },
     {
       "year": 2026,
       "district": "大寮區",
       "category": "預售屋",
-      "count": 24,
-      "totalPriceWan": 18905.984,
-      "totalAreaPing": 668.7852,
-      "avgUnitPriceWanPing": 28.269
+      "count": 26,
+      "totalPriceWan": 20359.98,
+      "totalAreaPing": 719.7504,
+      "avgUnitPriceWanPing": 28.288
     },
     {
       "year": 2026,
       "district": "大樹區",
       "category": "成屋",
-      "count": 3,
-      "totalPriceWan": 1122.996,
-      "totalAreaPing": 90.5806,
-      "avgUnitPriceWanPing": 12.398
+      "count": 4,
+      "totalPriceWan": 1552.999,
+      "totalAreaPing": 119.6297,
+      "avgUnitPriceWanPing": 12.982
     },
     {
       "year": 2026,
@@ -150,10 +150,10 @@
       "year": 2026,
       "district": "小港區",
       "category": "成屋",
-      "count": 182,
-      "totalPriceWan": 171490.988,
-      "totalAreaPing": 6675.0863,
-      "avgUnitPriceWanPing": 25.691
+      "count": 188,
+      "totalPriceWan": 177127.989,
+      "totalAreaPing": 6918.505,
+      "avgUnitPriceWanPing": 25.602
     },
     {
       "year": 2026,
@@ -168,46 +168,46 @@
       "year": 2026,
       "district": "岡山區",
       "category": "成屋",
-      "count": 88,
-      "totalPriceWan": 82952.769,
-      "totalAreaPing": 3808.5992,
-      "avgUnitPriceWanPing": 21.78
+      "count": 89,
+      "totalPriceWan": 83577.767,
+      "totalAreaPing": 3848.0421,
+      "avgUnitPriceWanPing": 21.72
     },
     {
       "year": 2026,
       "district": "左營區",
       "category": "成屋",
-      "count": 670,
-      "totalPriceWan": 899209.342,
-      "totalAreaPing": 28139.1954,
-      "avgUnitPriceWanPing": 31.956
+      "count": 700,
+      "totalPriceWan": 932856.361,
+      "totalAreaPing": 29221.4739,
+      "avgUnitPriceWanPing": 31.924
     },
     {
       "year": 2026,
       "district": "左營區",
       "category": "預售屋",
-      "count": 54,
-      "totalPriceWan": 72808.977,
-      "totalAreaPing": 1861.5215,
-      "avgUnitPriceWanPing": 39.113
+      "count": 59,
+      "totalPriceWan": 78812.983,
+      "totalAreaPing": 2025.6308,
+      "avgUnitPriceWanPing": 38.908
     },
     {
       "year": 2026,
       "district": "新興區",
       "category": "成屋",
-      "count": 209,
-      "totalPriceWan": 224682.024,
-      "totalAreaPing": 7070.484,
-      "avgUnitPriceWanPing": 31.777
+      "count": 216,
+      "totalPriceWan": 230187.035,
+      "totalAreaPing": 7254.4524,
+      "avgUnitPriceWanPing": 31.73
     },
     {
       "year": 2026,
       "district": "新興區",
       "category": "預售屋",
-      "count": 60,
-      "totalPriceWan": 91318.957,
-      "totalAreaPing": 1746.1662,
-      "avgUnitPriceWanPing": 52.297
+      "count": 64,
+      "totalPriceWan": 95721.956,
+      "totalAreaPing": 1844.9476,
+      "avgUnitPriceWanPing": 51.883
     },
     {
       "year": 2026,
@@ -231,37 +231,37 @@
       "year": 2026,
       "district": "梓官區",
       "category": "成屋",
-      "count": 8,
-      "totalPriceWan": 5642.985,
-      "totalAreaPing": 204.608,
-      "avgUnitPriceWanPing": 27.579
+      "count": 11,
+      "totalPriceWan": 7337.99,
+      "totalAreaPing": 294.629,
+      "avgUnitPriceWanPing": 24.906
     },
     {
       "year": 2026,
       "district": "楠梓區",
       "category": "成屋",
-      "count": 686,
-      "totalPriceWan": 734274.237,
-      "totalAreaPing": 25158.9411,
-      "avgUnitPriceWanPing": 29.185
+      "count": 708,
+      "totalPriceWan": 756601.254,
+      "totalAreaPing": 25907.6709,
+      "avgUnitPriceWanPing": 29.204
     },
     {
       "year": 2026,
       "district": "楠梓區",
       "category": "預售屋",
-      "count": 191,
-      "totalPriceWan": 226864.981,
-      "totalAreaPing": 5503.6398,
-      "avgUnitPriceWanPing": 41.221
+      "count": 195,
+      "totalPriceWan": 230429.976,
+      "totalAreaPing": 5597.1638,
+      "avgUnitPriceWanPing": 41.169
     },
     {
       "year": 2026,
       "district": "橋頭區",
       "category": "成屋",
-      "count": 176,
-      "totalPriceWan": 268926.959,
-      "totalAreaPing": 7952.1989,
-      "avgUnitPriceWanPing": 33.818
+      "count": 188,
+      "totalPriceWan": 287631.954,
+      "totalAreaPing": 8521.3557,
+      "avgUnitPriceWanPing": 33.754
     },
     {
       "year": 2026,
@@ -303,19 +303,19 @@
       "year": 2026,
       "district": "苓雅區",
       "category": "成屋",
-      "count": 466,
-      "totalPriceWan": 587568.476,
-      "totalAreaPing": 17530.6077,
-      "avgUnitPriceWanPing": 33.517
+      "count": 484,
+      "totalPriceWan": 608929.494,
+      "totalAreaPing": 18127.8395,
+      "avgUnitPriceWanPing": 33.591
     },
     {
       "year": 2026,
       "district": "苓雅區",
       "category": "預售屋",
-      "count": 186,
-      "totalPriceWan": 270682.071,
-      "totalAreaPing": 6579.1,
-      "avgUnitPriceWanPing": 41.143
+      "count": 192,
+      "totalPriceWan": 278610.067,
+      "totalAreaPing": 6778.1026,
+      "avgUnitPriceWanPing": 41.104
     },
     {
       "year": 2026,
@@ -330,10 +330,10 @@
       "year": 2026,
       "district": "路竹區",
       "category": "成屋",
-      "count": 10,
-      "totalPriceWan": 8769.983,
-      "totalAreaPing": 336.256,
-      "avgUnitPriceWanPing": 26.081
+      "count": 11,
+      "totalPriceWan": 9689.985,
+      "totalAreaPing": 372.8192,
+      "avgUnitPriceWanPing": 25.991
     },
     {
       "year": 2026,
@@ -357,10 +357,10 @@
       "year": 2026,
       "district": "鳥松區",
       "category": "成屋",
-      "count": 52,
-      "totalPriceWan": 62222.88,
-      "totalAreaPing": 2287.1118,
-      "avgUnitPriceWanPing": 27.206
+      "count": 53,
+      "totalPriceWan": 62422.879,
+      "totalAreaPing": 2300.2978,
+      "avgUnitPriceWanPing": 27.137
     },
     {
       "year": 2026,
@@ -375,28 +375,28 @@
       "year": 2026,
       "district": "鳳山區",
       "category": "成屋",
-      "count": 629,
-      "totalPriceWan": 712026.144,
-      "totalAreaPing": 25550.6877,
-      "avgUnitPriceWanPing": 27.867
+      "count": 649,
+      "totalPriceWan": 735967.122,
+      "totalAreaPing": 26353.5378,
+      "avgUnitPriceWanPing": 27.927
     },
     {
       "year": 2026,
       "district": "鳳山區",
       "category": "預售屋",
-      "count": 32,
-      "totalPriceWan": 28601.004,
-      "totalAreaPing": 885.6505,
-      "avgUnitPriceWanPing": 32.294
+      "count": 35,
+      "totalPriceWan": 31985.003,
+      "totalAreaPing": 999.7867,
+      "avgUnitPriceWanPing": 31.992
     },
     {
       "year": 2026,
       "district": "鹽埕區",
       "category": "成屋",
-      "count": 55,
-      "totalPriceWan": 38261.8,
-      "totalAreaPing": 1343.3632,
-      "avgUnitPriceWanPing": 28.482
+      "count": 56,
+      "totalPriceWan": 38434.801,
+      "totalAreaPing": 1352.4836,
+      "avgUnitPriceWanPing": 28.418
     },
     {
       "year": 2026,
@@ -411,19 +411,19 @@
       "year": 2026,
       "district": "鼓山區",
       "category": "成屋",
-      "count": 462,
-      "totalPriceWan": 873409.674,
-      "totalAreaPing": 23970.8813,
-      "avgUnitPriceWanPing": 36.436
+      "count": 483,
+      "totalPriceWan": 912019.711,
+      "totalAreaPing": 25035.273,
+      "avgUnitPriceWanPing": 36.429
     },
     {
       "year": 2026,
       "district": "鼓山區",
       "category": "預售屋",
-      "count": 107,
-      "totalPriceWan": 250988.987,
-      "totalAreaPing": 3929.2059,
-      "avgUnitPriceWanPing": 63.878
+      "count": 111,
+      "totalPriceWan": 258579.99,
+      "totalAreaPing": 4044.6067,
+      "avgUnitPriceWanPing": 63.932
     }
   ],
   "monthlyRecords": [
@@ -1493,10 +1493,10 @@
       "month": "2026-04",
       "district": "小港區",
       "category": "成屋",
-      "count": 20,
-      "totalPriceWan": 17561.006,
-      "totalAreaPing": 661.1047,
-      "avgUnitPriceWanPing": 26.563
+      "count": 21,
+      "totalPriceWan": 18661.002,
+      "totalAreaPing": 708.6396,
+      "avgUnitPriceWanPing": 26.334
     },
     {
       "month": "2026-04",
@@ -1682,10 +1682,10 @@
       "month": "2026-04",
       "district": "鼓山區",
       "category": "成屋",
-      "count": 67,
-      "totalPriceWan": 123311.651,
-      "totalAreaPing": 3294.0497,
-      "avgUnitPriceWanPing": 37.435
+      "count": 68,
+      "totalPriceWan": 126527.66,
+      "totalAreaPing": 3378.6771,
+      "avgUnitPriceWanPing": 37.449
     },
     {
       "month": "2026-04",
@@ -1880,10 +1880,10 @@
       "month": "2026-05",
       "district": "橋頭區",
       "category": "成屋",
-      "count": 25,
-      "totalPriceWan": 42556.959,
-      "totalAreaPing": 1215.5993,
-      "avgUnitPriceWanPing": 35.009
+      "count": 26,
+      "totalPriceWan": 43366.958,
+      "totalAreaPing": 1243.9708,
+      "avgUnitPriceWanPing": 34.862
     },
     {
       "month": "2026-05",
@@ -2024,10 +2024,10 @@
       "month": "2026-06",
       "district": "三民區",
       "category": "成屋",
-      "count": 115,
-      "totalPriceWan": 158188.444,
-      "totalAreaPing": 4576.807,
-      "avgUnitPriceWanPing": 34.563
+      "count": 116,
+      "totalPriceWan": 158926.443,
+      "totalAreaPing": 4595.6044,
+      "avgUnitPriceWanPing": 34.582
     },
     {
       "month": "2026-06",
@@ -2204,10 +2204,10 @@
       "month": "2026-06",
       "district": "楠梓區",
       "category": "成屋",
-      "count": 70,
-      "totalPriceWan": 81701.972,
-      "totalAreaPing": 2669.2208,
-      "avgUnitPriceWanPing": 30.609
+      "count": 71,
+      "totalPriceWan": 83387.965,
+      "totalAreaPing": 2714.4415,
+      "avgUnitPriceWanPing": 30.72
     },
     {
       "month": "2026-06",
@@ -2348,10 +2348,10 @@
       "month": "2026-07",
       "district": "三民區",
       "category": "成屋",
-      "count": 110,
-      "totalPriceWan": 126571.971,
-      "totalAreaPing": 4045.6836,
-      "avgUnitPriceWanPing": 31.286
+      "count": 111,
+      "totalPriceWan": 127521.971,
+      "totalAreaPing": 4084.5911,
+      "avgUnitPriceWanPing": 31.22
     },
     {
       "month": "2026-07",
@@ -2366,10 +2366,10 @@
       "month": "2026-07",
       "district": "仁武區",
       "category": "成屋",
-      "count": 41,
-      "totalPriceWan": 52396.038,
-      "totalAreaPing": 1739.3478,
-      "avgUnitPriceWanPing": 30.124
+      "count": 45,
+      "totalPriceWan": 57166.044,
+      "totalAreaPing": 1891.2936,
+      "avgUnitPriceWanPing": 30.226
     },
     {
       "month": "2026-07",
@@ -2393,10 +2393,10 @@
       "month": "2026-07",
       "district": "前鎮區",
       "category": "成屋",
-      "count": 41,
-      "totalPriceWan": 70289.969,
-      "totalAreaPing": 2035.8039,
-      "avgUnitPriceWanPing": 34.527
+      "count": 42,
+      "totalPriceWan": 74249.966,
+      "totalAreaPing": 2161.1478,
+      "avgUnitPriceWanPing": 34.357
     },
     {
       "month": "2026-07",
@@ -2411,10 +2411,10 @@
       "month": "2026-07",
       "district": "大寮區",
       "category": "成屋",
-      "count": 13,
-      "totalPriceWan": 10423.992,
-      "totalAreaPing": 472.7712,
-      "avgUnitPriceWanPing": 22.049
+      "count": 14,
+      "totalPriceWan": 11673.991,
+      "totalAreaPing": 516.5793,
+      "avgUnitPriceWanPing": 22.599
     },
     {
       "month": "2026-07",
@@ -2465,10 +2465,10 @@
       "month": "2026-07",
       "district": "左營區",
       "category": "成屋",
-      "count": 91,
-      "totalPriceWan": 122534.844,
-      "totalAreaPing": 3755.7494,
-      "avgUnitPriceWanPing": 32.626
+      "count": 92,
+      "totalPriceWan": 124214.848,
+      "totalAreaPing": 3804.5033,
+      "avgUnitPriceWanPing": 32.649
     },
     {
       "month": "2026-07",
@@ -2483,10 +2483,10 @@
       "month": "2026-07",
       "district": "新興區",
       "category": "成屋",
-      "count": 23,
-      "totalPriceWan": 31907.17,
-      "totalAreaPing": 985.6297,
-      "avgUnitPriceWanPing": 32.372
+      "count": 24,
+      "totalPriceWan": 33827.167,
+      "totalAreaPing": 1038.5249,
+      "avgUnitPriceWanPing": 32.572
     },
     {
       "month": "2026-07",
@@ -2510,10 +2510,10 @@
       "month": "2026-07",
       "district": "楠梓區",
       "category": "成屋",
-      "count": 90,
-      "totalPriceWan": 97541.009,
-      "totalAreaPing": 3301.5123,
-      "avgUnitPriceWanPing": 29.544
+      "count": 93,
+      "totalPriceWan": 100583.007,
+      "totalAreaPing": 3399.7946,
+      "avgUnitPriceWanPing": 29.585
     },
     {
       "month": "2026-07",
@@ -2528,10 +2528,10 @@
       "month": "2026-07",
       "district": "橋頭區",
       "category": "成屋",
-      "count": 24,
-      "totalPriceWan": 37402.988,
-      "totalAreaPing": 1090.3946,
-      "avgUnitPriceWanPing": 34.302
+      "count": 25,
+      "totalPriceWan": 40044.979,
+      "totalAreaPing": 1153.0968,
+      "avgUnitPriceWanPing": 34.728
     },
     {
       "month": "2026-07",
@@ -2609,10 +2609,10 @@
       "month": "2026-07",
       "district": "鳳山區",
       "category": "成屋",
-      "count": 68,
-      "totalPriceWan": 73712.969,
-      "totalAreaPing": 2795.5599,
-      "avgUnitPriceWanPing": 26.368
+      "count": 71,
+      "totalPriceWan": 77402.968,
+      "totalAreaPing": 2912.1979,
+      "avgUnitPriceWanPing": 26.579
     },
     {
       "month": "2026-07",
@@ -2654,10 +2654,10 @@
       "month": "2026-08",
       "district": "三民區",
       "category": "成屋",
-      "count": 90,
-      "totalPriceWan": 110191.835,
-      "totalAreaPing": 3209.2982,
-      "avgUnitPriceWanPing": 34.335
+      "count": 96,
+      "totalPriceWan": 117227.84,
+      "totalAreaPing": 3437.8642,
+      "avgUnitPriceWanPing": 34.099
     },
     {
       "month": "2026-08",
@@ -2672,10 +2672,10 @@
       "month": "2026-08",
       "district": "仁武區",
       "category": "成屋",
-      "count": 15,
-      "totalPriceWan": 18818.027,
-      "totalAreaPing": 632.9661,
-      "avgUnitPriceWanPing": 29.73
+      "count": 24,
+      "totalPriceWan": 28844.025,
+      "totalAreaPing": 962.1618,
+      "avgUnitPriceWanPing": 29.978
     },
     {
       "month": "2026-08",
@@ -2690,10 +2690,10 @@
       "month": "2026-08",
       "district": "前金區",
       "category": "成屋",
-      "count": 8,
-      "totalPriceWan": 6984.003,
-      "totalAreaPing": 210.1135,
-      "avgUnitPriceWanPing": 33.239
+      "count": 10,
+      "totalPriceWan": 9689.011,
+      "totalAreaPing": 314.1765,
+      "avgUnitPriceWanPing": 30.839
     },
     {
       "month": "2026-08",
@@ -2708,10 +2708,10 @@
       "month": "2026-08",
       "district": "前鎮區",
       "category": "成屋",
-      "count": 39,
-      "totalPriceWan": 52757.979,
-      "totalAreaPing": 1698.0747,
-      "avgUnitPriceWanPing": 31.069
+      "count": 42,
+      "totalPriceWan": 56417.988,
+      "totalAreaPing": 1819.0021,
+      "avgUnitPriceWanPing": 31.016
     },
     {
       "month": "2026-08",
@@ -2762,10 +2762,10 @@
       "month": "2026-08",
       "district": "小港區",
       "category": "成屋",
-      "count": 25,
-      "totalPriceWan": 23986.993,
-      "totalAreaPing": 934.964,
-      "avgUnitPriceWanPing": 25.656
+      "count": 26,
+      "totalPriceWan": 24798.993,
+      "totalAreaPing": 963.9647,
+      "avgUnitPriceWanPing": 25.726
     },
     {
       "month": "2026-08",
@@ -2789,10 +2789,10 @@
       "month": "2026-08",
       "district": "左營區",
       "category": "成屋",
-      "count": 73,
-      "totalPriceWan": 96981.056,
-      "totalAreaPing": 3123.6665,
-      "avgUnitPriceWanPing": 31.047
+      "count": 84,
+      "totalPriceWan": 108685.054,
+      "totalAreaPing": 3528.3964,
+      "avgUnitPriceWanPing": 30.803
     },
     {
       "month": "2026-08",
@@ -2823,12 +2823,21 @@
     },
     {
       "month": "2026-08",
+      "district": "梓官區",
+      "category": "成屋",
+      "count": 1,
+      "totalPriceWan": 664.999,
+      "totalAreaPing": 23.7281,
+      "avgUnitPriceWanPing": 28.026
+    },
+    {
+      "month": "2026-08",
       "district": "楠梓區",
       "category": "成屋",
-      "count": 59,
-      "totalPriceWan": 66364.992,
-      "totalAreaPing": 2247.8231,
-      "avgUnitPriceWanPing": 29.524
+      "count": 64,
+      "totalPriceWan": 70495.984,
+      "totalAreaPing": 2420.5779,
+      "avgUnitPriceWanPing": 29.124
     },
     {
       "month": "2026-08",
@@ -2843,10 +2852,10 @@
       "month": "2026-08",
       "district": "橋頭區",
       "category": "成屋",
-      "count": 13,
-      "totalPriceWan": 18451.99,
-      "totalAreaPing": 569.4895,
-      "avgUnitPriceWanPing": 32.401
+      "count": 17,
+      "totalPriceWan": 24539.997,
+      "totalAreaPing": 770.1439,
+      "avgUnitPriceWanPing": 31.864
     },
     {
       "month": "2026-08",
@@ -2861,10 +2870,10 @@
       "month": "2026-08",
       "district": "苓雅區",
       "category": "成屋",
-      "count": 50,
-      "totalPriceWan": 58582.894,
-      "totalAreaPing": 1745.3525,
-      "avgUnitPriceWanPing": 33.565
+      "count": 58,
+      "totalPriceWan": 69648.901,
+      "totalAreaPing": 2036.7054,
+      "avgUnitPriceWanPing": 34.197
     },
     {
       "month": "2026-08",
@@ -2906,10 +2915,10 @@
       "month": "2026-08",
       "district": "鳳山區",
       "category": "成屋",
-      "count": 61,
-      "totalPriceWan": 71392.954,
-      "totalAreaPing": 2557.931,
-      "avgUnitPriceWanPing": 27.91
+      "count": 66,
+      "totalPriceWan": 77965.953,
+      "totalAreaPing": 2779.2794,
+      "avgUnitPriceWanPing": 28.053
     },
     {
       "month": "2026-08",
@@ -2933,10 +2942,10 @@
       "month": "2026-08",
       "district": "鼓山區",
       "category": "成屋",
-      "count": 42,
-      "totalPriceWan": 98665.033,
-      "totalAreaPing": 2610.8715,
-      "avgUnitPriceWanPing": 37.79
+      "count": 45,
+      "totalPriceWan": 109433.019,
+      "totalAreaPing": 2893.5215,
+      "avgUnitPriceWanPing": 37.82
     },
     {
       "month": "2026-08",
@@ -2951,10 +2960,10 @@
       "month": "2026-09",
       "district": "三民區",
       "category": "成屋",
-      "count": 40,
-      "totalPriceWan": 45491.299,
-      "totalAreaPing": 1472.3734,
-      "avgUnitPriceWanPing": 30.897
+      "count": 59,
+      "totalPriceWan": 69832.314,
+      "totalAreaPing": 2235.7141,
+      "avgUnitPriceWanPing": 31.235
     },
     {
       "month": "2026-09",
@@ -2969,10 +2978,10 @@
       "month": "2026-09",
       "district": "仁武區",
       "category": "成屋",
-      "count": 6,
-      "totalPriceWan": 7670.993,
-      "totalAreaPing": 256.2659,
-      "avgUnitPriceWanPing": 29.934
+      "count": 8,
+      "totalPriceWan": 9850.998,
+      "totalAreaPing": 321.0977,
+      "avgUnitPriceWanPing": 30.679
     },
     {
       "month": "2026-09",
@@ -2987,10 +2996,10 @@
       "month": "2026-09",
       "district": "前金區",
       "category": "成屋",
-      "count": 7,
-      "totalPriceWan": 6258.007,
-      "totalAreaPing": 277.5559,
-      "avgUnitPriceWanPing": 22.547
+      "count": 8,
+      "totalPriceWan": 10108.001,
+      "totalAreaPing": 409.6697,
+      "avgUnitPriceWanPing": 24.674
     },
     {
       "month": "2026-09",
@@ -3005,10 +3014,10 @@
       "month": "2026-09",
       "district": "前鎮區",
       "category": "成屋",
-      "count": 11,
-      "totalPriceWan": 13273.018,
-      "totalAreaPing": 383.0558,
-      "avgUnitPriceWanPing": 34.65
+      "count": 21,
+      "totalPriceWan": 26164.035,
+      "totalAreaPing": 782.4314,
+      "avgUnitPriceWanPing": 33.439
     },
     {
       "month": "2026-09",
@@ -3023,10 +3032,10 @@
       "month": "2026-09",
       "district": "大寮區",
       "category": "成屋",
-      "count": 4,
-      "totalPriceWan": 1722.997,
-      "totalAreaPing": 141.0527,
-      "avgUnitPriceWanPing": 12.215
+      "count": 6,
+      "totalPriceWan": 3615.994,
+      "totalAreaPing": 247.6084,
+      "avgUnitPriceWanPing": 14.604
     },
     {
       "month": "2026-09",
@@ -3050,10 +3059,10 @@
       "month": "2026-09",
       "district": "小港區",
       "category": "成屋",
-      "count": 5,
-      "totalPriceWan": 3468.995,
-      "totalAreaPing": 156.0144,
-      "avgUnitPriceWanPing": 22.235
+      "count": 8,
+      "totalPriceWan": 6353.997,
+      "totalAreaPing": 291.5314,
+      "avgUnitPriceWanPing": 21.795
     },
     {
       "month": "2026-09",
@@ -3068,19 +3077,19 @@
       "month": "2026-09",
       "district": "岡山區",
       "category": "成屋",
-      "count": 5,
-      "totalPriceWan": 4763.99,
-      "totalAreaPing": 220.9914,
-      "avgUnitPriceWanPing": 21.557
+      "count": 6,
+      "totalPriceWan": 5388.988,
+      "totalAreaPing": 260.4344,
+      "avgUnitPriceWanPing": 20.692
     },
     {
       "month": "2026-09",
       "district": "左營區",
       "category": "成屋",
-      "count": 27,
-      "totalPriceWan": 32989.048,
-      "totalAreaPing": 1056.9744,
-      "avgUnitPriceWanPing": 31.211
+      "count": 38,
+      "totalPriceWan": 45586.058,
+      "totalAreaPing": 1436.4546,
+      "avgUnitPriceWanPing": 31.735
     },
     {
       "month": "2026-09",
@@ -3095,10 +3104,10 @@
       "month": "2026-09",
       "district": "新興區",
       "category": "成屋",
-      "count": 7,
-      "totalPriceWan": 8555.0,
-      "totalAreaPing": 224.8694,
-      "avgUnitPriceWanPing": 38.044
+      "count": 11,
+      "totalPriceWan": 10970.009,
+      "totalAreaPing": 324.8033,
+      "avgUnitPriceWanPing": 33.774
     },
     {
       "month": "2026-09",
@@ -3111,12 +3120,21 @@
     },
     {
       "month": "2026-09",
+      "district": "梓官區",
+      "category": "成屋",
+      "count": 1,
+      "totalPriceWan": 800.005,
+      "totalAreaPing": 52.4233,
+      "avgUnitPriceWanPing": 15.26
+    },
+    {
+      "month": "2026-09",
       "district": "楠梓區",
       "category": "成屋",
-      "count": 20,
-      "totalPriceWan": 17539.969,
-      "totalAreaPing": 636.8139,
-      "avgUnitPriceWanPing": 27.543
+      "count": 31,
+      "totalPriceWan": 28744.998,
+      "totalAreaPing": 1004.3031,
+      "avgUnitPriceWanPing": 28.622
     },
     {
       "month": "2026-09",
@@ -3131,10 +3149,10 @@
       "month": "2026-09",
       "district": "橋頭區",
       "category": "成屋",
-      "count": 4,
-      "totalPriceWan": 5526.009,
-      "totalAreaPing": 148.9177,
-      "avgUnitPriceWanPing": 37.108
+      "count": 6,
+      "totalPriceWan": 9281.004,
+      "totalAreaPing": 257.8208,
+      "avgUnitPriceWanPing": 35.998
     },
     {
       "month": "2026-09",
@@ -3149,10 +3167,10 @@
       "month": "2026-09",
       "district": "苓雅區",
       "category": "成屋",
-      "count": 25,
-      "totalPriceWan": 28851.98,
-      "totalAreaPing": 991.7251,
-      "avgUnitPriceWanPing": 29.093
+      "count": 33,
+      "totalPriceWan": 37213.99,
+      "totalAreaPing": 1226.7706,
+      "avgUnitPriceWanPing": 30.335
     },
     {
       "month": "2026-09",
@@ -3162,6 +3180,15 @@
       "totalPriceWan": 13261.009,
       "totalAreaPing": 327.8102,
       "avgUnitPriceWanPing": 40.453
+    },
+    {
+      "month": "2026-09",
+      "district": "路竹區",
+      "category": "成屋",
+      "count": 1,
+      "totalPriceWan": 920.002,
+      "totalAreaPing": 36.5632,
+      "avgUnitPriceWanPing": 25.162
     },
     {
       "month": "2026-09",
@@ -3185,10 +3212,10 @@
       "month": "2026-09",
       "district": "鳳山區",
       "category": "成屋",
-      "count": 25,
-      "totalPriceWan": 25939.0,
-      "totalAreaPing": 1019.0409,
-      "avgUnitPriceWanPing": 25.454
+      "count": 34,
+      "totalPriceWan": 36267.978,
+      "totalAreaPing": 1386.167,
+      "avgUnitPriceWanPing": 26.164
     },
     {
       "month": "2026-09",
@@ -3212,10 +3239,10 @@
       "month": "2026-09",
       "district": "鼓山區",
       "category": "成屋",
-      "count": 17,
-      "totalPriceWan": 27170.992,
-      "totalAreaPing": 785.5593,
-      "avgUnitPriceWanPing": 34.588
+      "count": 30,
+      "totalPriceWan": 44201.015,
+      "totalAreaPing": 1280.5461,
+      "avgUnitPriceWanPing": 34.517
     },
     {
       "month": "2026-09",
@@ -3230,37 +3257,91 @@
       "month": "2026-10",
       "district": "三民區",
       "category": "成屋",
-      "count": 4,
-      "totalPriceWan": 2903.994,
-      "totalAreaPing": 127.9273,
-      "avgUnitPriceWanPing": 22.7
+      "count": 12,
+      "totalPriceWan": 8819.0,
+      "totalAreaPing": 366.1642,
+      "avgUnitPriceWanPing": 24.085
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "category": "預售屋",
+      "count": 11,
+      "totalPriceWan": 17317.999,
+      "totalAreaPing": 369.7216,
+      "avgUnitPriceWanPing": 46.841
     },
     {
       "month": "2026-10",
       "district": "仁武區",
       "category": "成屋",
-      "count": 2,
-      "totalPriceWan": 1803.949,
-      "totalAreaPing": 78.411,
-      "avgUnitPriceWanPing": 23.006
+      "count": 3,
+      "totalPriceWan": 2793.945,
+      "totalAreaPing": 113.5857,
+      "avgUnitPriceWanPing": 24.598
+    },
+    {
+      "month": "2026-10",
+      "district": "仁武區",
+      "category": "預售屋",
+      "count": 1,
+      "totalPriceWan": 1155.0,
+      "totalAreaPing": 34.9115,
+      "avgUnitPriceWanPing": 33.084
     },
     {
       "month": "2026-10",
       "district": "前金區",
       "category": "成屋",
-      "count": 1,
-      "totalPriceWan": 109.999,
-      "totalAreaPing": 8.5729,
-      "avgUnitPriceWanPing": 12.831
+      "count": 2,
+      "totalPriceWan": 699.999,
+      "totalAreaPing": 30.8006,
+      "avgUnitPriceWanPing": 22.727
+    },
+    {
+      "month": "2026-10",
+      "district": "前金區",
+      "category": "預售屋",
+      "count": 4,
+      "totalPriceWan": 8415.003,
+      "totalAreaPing": 158.4162,
+      "avgUnitPriceWanPing": 53.12
     },
     {
       "month": "2026-10",
       "district": "前鎮區",
       "category": "成屋",
+      "count": 6,
+      "totalPriceWan": 8094.005,
+      "totalAreaPing": 256.399,
+      "avgUnitPriceWanPing": 31.568
+    },
+    {
+      "month": "2026-10",
+      "district": "前鎮區",
+      "category": "預售屋",
+      "count": 16,
+      "totalPriceWan": 19414.009,
+      "totalAreaPing": 468.4757,
+      "avgUnitPriceWanPing": 41.441
+    },
+    {
+      "month": "2026-10",
+      "district": "大寮區",
+      "category": "預售屋",
       "count": 2,
-      "totalPriceWan": 1436.0,
-      "totalAreaPing": 51.0681,
-      "avgUnitPriceWanPing": 28.119
+      "totalPriceWan": 1453.996,
+      "totalAreaPing": 50.9652,
+      "avgUnitPriceWanPing": 28.529
+    },
+    {
+      "month": "2026-10",
+      "district": "大樹區",
+      "category": "成屋",
+      "count": 1,
+      "totalPriceWan": 430.003,
+      "totalAreaPing": 29.0491,
+      "avgUnitPriceWanPing": 14.803
     },
     {
       "month": "2026-10",
@@ -3275,37 +3356,82 @@
       "month": "2026-10",
       "district": "小港區",
       "category": "成屋",
-      "count": 1,
-      "totalPriceWan": 809.998,
-      "totalAreaPing": 31.6929,
-      "avgUnitPriceWanPing": 25.558
+      "count": 2,
+      "totalPriceWan": 1650.001,
+      "totalAreaPing": 63.0592,
+      "avgUnitPriceWanPing": 26.166
     },
     {
       "month": "2026-10",
       "district": "左營區",
       "category": "成屋",
-      "count": 2,
-      "totalPriceWan": 1369.995,
-      "totalAreaPing": 55.784,
-      "avgUnitPriceWanPing": 24.559
+      "count": 9,
+      "totalPriceWan": 9036.003,
+      "totalAreaPing": 305.0985,
+      "avgUnitPriceWanPing": 29.617
+    },
+    {
+      "month": "2026-10",
+      "district": "左營區",
+      "category": "預售屋",
+      "count": 5,
+      "totalPriceWan": 6004.006,
+      "totalAreaPing": 164.1093,
+      "avgUnitPriceWanPing": 36.585
     },
     {
       "month": "2026-10",
       "district": "新興區",
       "category": "成屋",
+      "count": 3,
+      "totalPriceWan": 1495.002,
+      "totalAreaPing": 43.6538,
+      "avgUnitPriceWanPing": 34.247
+    },
+    {
+      "month": "2026-10",
+      "district": "新興區",
+      "category": "預售屋",
+      "count": 4,
+      "totalPriceWan": 4402.998,
+      "totalAreaPing": 98.7814,
+      "avgUnitPriceWanPing": 44.573
+    },
+    {
+      "month": "2026-10",
+      "district": "梓官區",
+      "category": "成屋",
       "count": 1,
-      "totalPriceWan": 324.999,
-      "totalAreaPing": 12.5144,
-      "avgUnitPriceWanPing": 25.97
+      "totalPriceWan": 230.002,
+      "totalAreaPing": 13.8696,
+      "avgUnitPriceWanPing": 16.583
     },
     {
       "month": "2026-10",
       "district": "楠梓區",
       "category": "成屋",
+      "count": 6,
+      "totalPriceWan": 6882.996,
+      "totalAreaPing": 213.5983,
+      "avgUnitPriceWanPing": 32.224
+    },
+    {
+      "month": "2026-10",
+      "district": "楠梓區",
+      "category": "預售屋",
       "count": 4,
-      "totalPriceWan": 4619.991,
-      "totalAreaPing": 148.6152,
-      "avgUnitPriceWanPing": 31.087
+      "totalPriceWan": 3564.995,
+      "totalAreaPing": 93.5239,
+      "avgUnitPriceWanPing": 38.119
+    },
+    {
+      "month": "2026-10",
+      "district": "橋頭區",
+      "category": "成屋",
+      "count": 4,
+      "totalPriceWan": 5410.004,
+      "totalAreaPing": 168.5258,
+      "avgUnitPriceWanPing": 32.102
     },
     {
       "month": "2026-10",
@@ -3320,28 +3446,73 @@
       "month": "2026-10",
       "district": "苓雅區",
       "category": "成屋",
-      "count": 2,
-      "totalPriceWan": 1630.004,
-      "totalAreaPing": 68.5677,
-      "avgUnitPriceWanPing": 23.772
+      "count": 4,
+      "totalPriceWan": 3563.004,
+      "totalAreaPing": 139.4011,
+      "avgUnitPriceWanPing": 25.559
+    },
+    {
+      "month": "2026-10",
+      "district": "苓雅區",
+      "category": "預售屋",
+      "count": 6,
+      "totalPriceWan": 7927.996,
+      "totalAreaPing": 199.0027,
+      "avgUnitPriceWanPing": 39.839
+    },
+    {
+      "month": "2026-10",
+      "district": "鳥松區",
+      "category": "成屋",
+      "count": 1,
+      "totalPriceWan": 200.0,
+      "totalAreaPing": 13.186,
+      "avgUnitPriceWanPing": 15.168
     },
     {
       "month": "2026-10",
       "district": "鳳山區",
       "category": "成屋",
-      "count": 2,
-      "totalPriceWan": 1426.0,
-      "totalAreaPing": 55.3908,
-      "avgUnitPriceWanPing": 25.744
+      "count": 5,
+      "totalPriceWan": 4775.002,
+      "totalAreaPing": 153.1285,
+      "avgUnitPriceWanPing": 31.183
+    },
+    {
+      "month": "2026-10",
+      "district": "鳳山區",
+      "category": "預售屋",
+      "count": 3,
+      "totalPriceWan": 3383.998,
+      "totalAreaPing": 114.1363,
+      "avgUnitPriceWanPing": 29.649
+    },
+    {
+      "month": "2026-10",
+      "district": "鹽埕區",
+      "category": "成屋",
+      "count": 1,
+      "totalPriceWan": 173.001,
+      "totalAreaPing": 9.1204,
+      "avgUnitPriceWanPing": 18.969
     },
     {
       "month": "2026-10",
       "district": "鼓山區",
       "category": "成屋",
-      "count": 1,
-      "totalPriceWan": 1105.005,
-      "totalAreaPing": 28.9281,
-      "avgUnitPriceWanPing": 38.198
+      "count": 5,
+      "totalPriceWan": 8701.024,
+      "totalAreaPing": 231.0556,
+      "avgUnitPriceWanPing": 37.658
+    },
+    {
+      "month": "2026-10",
+      "district": "鼓山區",
+      "category": "預售屋",
+      "count": 4,
+      "totalPriceWan": 7591.003,
+      "totalAreaPing": 115.4007,
+      "avgUnitPriceWanPing": 65.78
     }
   ],
   "ageMonthlyRecords": [
@@ -4870,10 +5041,10 @@
       "month": "2026-04",
       "district": "小港區",
       "category": "5年內成屋",
-      "count": 10,
-      "totalPriceWan": 10160.006,
-      "totalAreaPing": 326.1948,
-      "avgUnitPriceWanPing": 31.147
+      "count": 11,
+      "totalPriceWan": 11260.002,
+      "totalAreaPing": 373.7297,
+      "avgUnitPriceWanPing": 30.129
     },
     {
       "month": "2026-04",
@@ -5149,10 +5320,10 @@
       "month": "2026-04",
       "district": "鼓山區",
       "category": "中古屋",
-      "count": 58,
-      "totalPriceWan": 102356.644,
-      "totalAreaPing": 2869.0402,
-      "avgUnitPriceWanPing": 35.676
+      "count": 59,
+      "totalPriceWan": 105572.653,
+      "totalAreaPing": 2953.6676,
+      "avgUnitPriceWanPing": 35.743
     },
     {
       "month": "2026-04",
@@ -5437,10 +5608,10 @@
       "month": "2026-05",
       "district": "橋頭區",
       "category": "5年內成屋",
-      "count": 15,
-      "totalPriceWan": 31988.963,
-      "totalAreaPing": 808.0713,
-      "avgUnitPriceWanPing": 39.587
+      "count": 16,
+      "totalPriceWan": 32798.962,
+      "totalAreaPing": 836.4428,
+      "avgUnitPriceWanPing": 39.212
     },
     {
       "month": "2026-05",
@@ -5644,10 +5815,10 @@
       "month": "2026-06",
       "district": "三民區",
       "category": "中古屋",
-      "count": 49,
-      "totalPriceWan": 48510.438,
-      "totalAreaPing": 1869.8675,
-      "avgUnitPriceWanPing": 25.943
+      "count": 50,
+      "totalPriceWan": 49248.438,
+      "totalAreaPing": 1888.6649,
+      "avgUnitPriceWanPing": 26.076
     },
     {
       "month": "2026-06",
@@ -5905,10 +6076,10 @@
       "month": "2026-06",
       "district": "楠梓區",
       "category": "5年內成屋",
-      "count": 39,
-      "totalPriceWan": 51853.987,
-      "totalAreaPing": 1544.0085,
-      "avgUnitPriceWanPing": 33.584
+      "count": 40,
+      "totalPriceWan": 53539.98,
+      "totalAreaPing": 1589.2292,
+      "avgUnitPriceWanPing": 33.689
     },
     {
       "month": "2026-06",
@@ -6121,10 +6292,10 @@
       "month": "2026-07",
       "district": "三民區",
       "category": "中古屋",
-      "count": 64,
-      "totalPriceWan": 61598.95,
-      "totalAreaPing": 2440.8121,
-      "avgUnitPriceWanPing": 25.237
+      "count": 65,
+      "totalPriceWan": 62548.95,
+      "totalAreaPing": 2479.7196,
+      "avgUnitPriceWanPing": 25.224
     },
     {
       "month": "2026-07",
@@ -6139,10 +6310,10 @@
       "month": "2026-07",
       "district": "仁武區",
       "category": "5年內成屋",
-      "count": 34,
-      "totalPriceWan": 46089.043,
-      "totalAreaPing": 1466.6048,
-      "avgUnitPriceWanPing": 31.426
+      "count": 38,
+      "totalPriceWan": 50859.048,
+      "totalAreaPing": 1618.5505,
+      "avgUnitPriceWanPing": 31.423
     },
     {
       "month": "2026-07",
@@ -6193,10 +6364,10 @@
       "month": "2026-07",
       "district": "前鎮區",
       "category": "中古屋",
-      "count": 24,
-      "totalPriceWan": 36964.942,
-      "totalAreaPing": 1242.6398,
-      "avgUnitPriceWanPing": 29.747
+      "count": 25,
+      "totalPriceWan": 40924.939,
+      "totalAreaPing": 1367.9837,
+      "avgUnitPriceWanPing": 29.916
     },
     {
       "month": "2026-07",
@@ -6211,10 +6382,10 @@
       "month": "2026-07",
       "district": "大寮區",
       "category": "5年內成屋",
-      "count": 7,
-      "totalPriceWan": 7757.99,
-      "totalAreaPing": 265.3167,
-      "avgUnitPriceWanPing": 29.24
+      "count": 8,
+      "totalPriceWan": 9007.989,
+      "totalAreaPing": 309.1248,
+      "avgUnitPriceWanPing": 29.14
     },
     {
       "month": "2026-07",
@@ -6301,10 +6472,10 @@
       "month": "2026-07",
       "district": "左營區",
       "category": "中古屋",
-      "count": 60,
-      "totalPriceWan": 71123.001,
-      "totalAreaPing": 2516.3645,
-      "avgUnitPriceWanPing": 28.264
+      "count": 61,
+      "totalPriceWan": 72803.005,
+      "totalAreaPing": 2565.1184,
+      "avgUnitPriceWanPing": 28.382
     },
     {
       "month": "2026-07",
@@ -6328,10 +6499,10 @@
       "month": "2026-07",
       "district": "新興區",
       "category": "中古屋",
-      "count": 10,
-      "totalPriceWan": 14620.987,
-      "totalAreaPing": 544.1249,
-      "avgUnitPriceWanPing": 26.871
+      "count": 11,
+      "totalPriceWan": 16540.985,
+      "totalAreaPing": 597.0201,
+      "avgUnitPriceWanPing": 27.706
     },
     {
       "month": "2026-07",
@@ -6355,19 +6526,19 @@
       "month": "2026-07",
       "district": "楠梓區",
       "category": "5年內成屋",
-      "count": 45,
-      "totalPriceWan": 57127.014,
-      "totalAreaPing": 1670.6622,
-      "avgUnitPriceWanPing": 34.194
+      "count": 47,
+      "totalPriceWan": 59233.015,
+      "totalAreaPing": 1735.7118,
+      "avgUnitPriceWanPing": 34.126
     },
     {
       "month": "2026-07",
       "district": "楠梓區",
       "category": "中古屋",
-      "count": 45,
-      "totalPriceWan": 40413.996,
-      "totalAreaPing": 1630.8502,
-      "avgUnitPriceWanPing": 24.781
+      "count": 46,
+      "totalPriceWan": 41349.992,
+      "totalAreaPing": 1664.0828,
+      "avgUnitPriceWanPing": 24.849
     },
     {
       "month": "2026-07",
@@ -6382,10 +6553,10 @@
       "month": "2026-07",
       "district": "橋頭區",
       "category": "5年內成屋",
-      "count": 18,
-      "totalPriceWan": 31701.0,
-      "totalAreaPing": 847.9711,
-      "avgUnitPriceWanPing": 37.385
+      "count": 19,
+      "totalPriceWan": 34342.991,
+      "totalAreaPing": 910.6733,
+      "avgUnitPriceWanPing": 37.712
     },
     {
       "month": "2026-07",
@@ -6490,10 +6661,10 @@
       "month": "2026-07",
       "district": "鳳山區",
       "category": "5年內成屋",
-      "count": 24,
-      "totalPriceWan": 30211.971,
-      "totalAreaPing": 951.2657,
-      "avgUnitPriceWanPing": 31.76
+      "count": 27,
+      "totalPriceWan": 33901.971,
+      "totalAreaPing": 1067.9037,
+      "avgUnitPriceWanPing": 31.746
     },
     {
       "month": "2026-07",
@@ -6562,19 +6733,19 @@
       "month": "2026-08",
       "district": "三民區",
       "category": "5年內成屋",
-      "count": 41,
-      "totalPriceWan": 63944.025,
-      "totalAreaPing": 1550.7482,
-      "avgUnitPriceWanPing": 41.234
+      "count": 44,
+      "totalPriceWan": 68537.023,
+      "totalAreaPing": 1663.7652,
+      "avgUnitPriceWanPing": 41.194
     },
     {
       "month": "2026-08",
       "district": "三民區",
       "category": "中古屋",
-      "count": 49,
-      "totalPriceWan": 46247.81,
-      "totalAreaPing": 1658.5501,
-      "avgUnitPriceWanPing": 27.884
+      "count": 52,
+      "totalPriceWan": 48690.818,
+      "totalAreaPing": 1774.099,
+      "avgUnitPriceWanPing": 27.445
     },
     {
       "month": "2026-08",
@@ -6589,19 +6760,19 @@
       "month": "2026-08",
       "district": "仁武區",
       "category": "5年內成屋",
-      "count": 14,
-      "totalPriceWan": 17958.023,
-      "totalAreaPing": 598.1847,
-      "avgUnitPriceWanPing": 30.021
+      "count": 21,
+      "totalPriceWan": 26046.022,
+      "totalAreaPing": 853.1378,
+      "avgUnitPriceWanPing": 30.53
     },
     {
       "month": "2026-08",
       "district": "仁武區",
       "category": "中古屋",
-      "count": 1,
-      "totalPriceWan": 860.004,
-      "totalAreaPing": 34.7815,
-      "avgUnitPriceWanPing": 24.726
+      "count": 3,
+      "totalPriceWan": 2798.003,
+      "totalAreaPing": 109.024,
+      "avgUnitPriceWanPing": 25.664
     },
     {
       "month": "2026-08",
@@ -6625,10 +6796,10 @@
       "month": "2026-08",
       "district": "前金區",
       "category": "中古屋",
-      "count": 6,
-      "totalPriceWan": 3916.002,
-      "totalAreaPing": 136.4668,
-      "avgUnitPriceWanPing": 28.696
+      "count": 8,
+      "totalPriceWan": 6621.01,
+      "totalAreaPing": 240.5299,
+      "avgUnitPriceWanPing": 27.527
     },
     {
       "month": "2026-08",
@@ -6643,19 +6814,19 @@
       "month": "2026-08",
       "district": "前鎮區",
       "category": "5年內成屋",
-      "count": 15,
-      "totalPriceWan": 25028.019,
-      "totalAreaPing": 618.8848,
-      "avgUnitPriceWanPing": 40.441
+      "count": 16,
+      "totalPriceWan": 26808.02,
+      "totalAreaPing": 660.2668,
+      "avgUnitPriceWanPing": 40.602
     },
     {
       "month": "2026-08",
       "district": "前鎮區",
       "category": "中古屋",
-      "count": 24,
-      "totalPriceWan": 27729.96,
-      "totalAreaPing": 1079.19,
-      "avgUnitPriceWanPing": 25.695
+      "count": 26,
+      "totalPriceWan": 29609.969,
+      "totalAreaPing": 1158.7354,
+      "avgUnitPriceWanPing": 25.554
     },
     {
       "month": "2026-08",
@@ -6724,10 +6895,10 @@
       "month": "2026-08",
       "district": "小港區",
       "category": "中古屋",
-      "count": 14,
-      "totalPriceWan": 13269.996,
-      "totalAreaPing": 589.512,
-      "avgUnitPriceWanPing": 22.51
+      "count": 15,
+      "totalPriceWan": 14081.996,
+      "totalAreaPing": 618.5127,
+      "avgUnitPriceWanPing": 22.768
     },
     {
       "month": "2026-08",
@@ -6760,19 +6931,19 @@
       "month": "2026-08",
       "district": "左營區",
       "category": "5年內成屋",
-      "count": 27,
-      "totalPriceWan": 40403.01,
-      "totalAreaPing": 1010.1776,
-      "avgUnitPriceWanPing": 39.996
+      "count": 29,
+      "totalPriceWan": 42421.011,
+      "totalAreaPing": 1061.3969,
+      "avgUnitPriceWanPing": 39.967
     },
     {
       "month": "2026-08",
       "district": "左營區",
       "category": "中古屋",
-      "count": 46,
-      "totalPriceWan": 56578.046,
-      "totalAreaPing": 2113.4889,
-      "avgUnitPriceWanPing": 26.77
+      "count": 55,
+      "totalPriceWan": 66264.043,
+      "totalAreaPing": 2466.9995,
+      "avgUnitPriceWanPing": 26.86
     },
     {
       "month": "2026-08",
@@ -6812,21 +6983,30 @@
     },
     {
       "month": "2026-08",
+      "district": "梓官區",
+      "category": "5年內成屋",
+      "count": 1,
+      "totalPriceWan": 664.999,
+      "totalAreaPing": 23.7281,
+      "avgUnitPriceWanPing": 28.026
+    },
+    {
+      "month": "2026-08",
       "district": "楠梓區",
       "category": "5年內成屋",
-      "count": 27,
-      "totalPriceWan": 36428.037,
-      "totalAreaPing": 1026.9633,
-      "avgUnitPriceWanPing": 35.472
+      "count": 29,
+      "totalPriceWan": 38298.039,
+      "totalAreaPing": 1084.0874,
+      "avgUnitPriceWanPing": 35.327
     },
     {
       "month": "2026-08",
       "district": "楠梓區",
       "category": "中古屋",
-      "count": 32,
-      "totalPriceWan": 29936.955,
-      "totalAreaPing": 1220.8598,
-      "avgUnitPriceWanPing": 24.521
+      "count": 35,
+      "totalPriceWan": 32197.945,
+      "totalAreaPing": 1336.4904,
+      "avgUnitPriceWanPing": 24.091
     },
     {
       "month": "2026-08",
@@ -6841,19 +7021,19 @@
       "month": "2026-08",
       "district": "橋頭區",
       "category": "5年內成屋",
-      "count": 5,
-      "totalPriceWan": 9381.997,
-      "totalAreaPing": 241.7217,
-      "avgUnitPriceWanPing": 38.813
+      "count": 6,
+      "totalPriceWan": 11099.997,
+      "totalAreaPing": 284.6586,
+      "avgUnitPriceWanPing": 38.994
     },
     {
       "month": "2026-08",
       "district": "橋頭區",
       "category": "中古屋",
-      "count": 8,
-      "totalPriceWan": 9069.992,
-      "totalAreaPing": 327.7678,
-      "avgUnitPriceWanPing": 27.672
+      "count": 11,
+      "totalPriceWan": 13440.0,
+      "totalAreaPing": 485.4853,
+      "avgUnitPriceWanPing": 27.684
     },
     {
       "month": "2026-08",
@@ -6868,19 +7048,19 @@
       "month": "2026-08",
       "district": "苓雅區",
       "category": "5年內成屋",
-      "count": 23,
-      "totalPriceWan": 32742.994,
-      "totalAreaPing": 789.0622,
-      "avgUnitPriceWanPing": 41.496
+      "count": 29,
+      "totalPriceWan": 42493.003,
+      "totalAreaPing": 1033.4217,
+      "avgUnitPriceWanPing": 41.119
     },
     {
       "month": "2026-08",
       "district": "苓雅區",
       "category": "中古屋",
-      "count": 27,
-      "totalPriceWan": 25839.899,
-      "totalAreaPing": 956.2903,
-      "avgUnitPriceWanPing": 27.021
+      "count": 29,
+      "totalPriceWan": 27155.897,
+      "totalAreaPing": 1003.2836,
+      "avgUnitPriceWanPing": 27.067
     },
     {
       "month": "2026-08",
@@ -6922,19 +7102,19 @@
       "month": "2026-08",
       "district": "鳳山區",
       "category": "5年內成屋",
-      "count": 28,
-      "totalPriceWan": 37485.966,
-      "totalAreaPing": 1126.5766,
-      "avgUnitPriceWanPing": 33.274
+      "count": 31,
+      "totalPriceWan": 41668.96,
+      "totalAreaPing": 1248.9136,
+      "avgUnitPriceWanPing": 33.364
     },
     {
       "month": "2026-08",
       "district": "鳳山區",
       "category": "中古屋",
-      "count": 33,
-      "totalPriceWan": 33906.989,
-      "totalAreaPing": 1431.3544,
-      "avgUnitPriceWanPing": 23.689
+      "count": 35,
+      "totalPriceWan": 36296.992,
+      "totalAreaPing": 1530.3657,
+      "avgUnitPriceWanPing": 23.718
     },
     {
       "month": "2026-08",
@@ -6967,10 +7147,10 @@
       "month": "2026-08",
       "district": "鼓山區",
       "category": "中古屋",
-      "count": 34,
-      "totalPriceWan": 85147.028,
-      "totalAreaPing": 2293.5248,
-      "avgUnitPriceWanPing": 37.125
+      "count": 37,
+      "totalPriceWan": 95915.014,
+      "totalAreaPing": 2576.1748,
+      "avgUnitPriceWanPing": 37.232
     },
     {
       "month": "2026-08",
@@ -6985,19 +7165,19 @@
       "month": "2026-09",
       "district": "三民區",
       "category": "5年內成屋",
-      "count": 16,
-      "totalPriceWan": 24523.993,
-      "totalAreaPing": 585.9123,
-      "avgUnitPriceWanPing": 41.856
+      "count": 24,
+      "totalPriceWan": 34135.985,
+      "totalAreaPing": 848.4581,
+      "avgUnitPriceWanPing": 40.233
     },
     {
       "month": "2026-09",
       "district": "三民區",
       "category": "中古屋",
-      "count": 24,
-      "totalPriceWan": 20967.306,
-      "totalAreaPing": 886.4612,
-      "avgUnitPriceWanPing": 23.653
+      "count": 35,
+      "totalPriceWan": 35696.329,
+      "totalAreaPing": 1387.256,
+      "avgUnitPriceWanPing": 25.732
     },
     {
       "month": "2026-09",
@@ -7012,10 +7192,10 @@
       "month": "2026-09",
       "district": "仁武區",
       "category": "5年內成屋",
-      "count": 5,
-      "totalPriceWan": 6210.987,
-      "totalAreaPing": 204.9498,
-      "avgUnitPriceWanPing": 30.305
+      "count": 7,
+      "totalPriceWan": 8390.991,
+      "totalAreaPing": 269.7816,
+      "avgUnitPriceWanPing": 31.103
     },
     {
       "month": "2026-09",
@@ -7039,10 +7219,10 @@
       "month": "2026-09",
       "district": "前金區",
       "category": "中古屋",
-      "count": 7,
-      "totalPriceWan": 6258.007,
-      "totalAreaPing": 277.5559,
-      "avgUnitPriceWanPing": 22.547
+      "count": 8,
+      "totalPriceWan": 10108.001,
+      "totalAreaPing": 409.6697,
+      "avgUnitPriceWanPing": 24.674
     },
     {
       "month": "2026-09",
@@ -7057,19 +7237,19 @@
       "month": "2026-09",
       "district": "前鎮區",
       "category": "5年內成屋",
-      "count": 3,
-      "totalPriceWan": 3645.004,
-      "totalAreaPing": 89.9786,
-      "avgUnitPriceWanPing": 40.51
+      "count": 6,
+      "totalPriceWan": 6748.0,
+      "totalAreaPing": 186.2432,
+      "avgUnitPriceWanPing": 36.232
     },
     {
       "month": "2026-09",
       "district": "前鎮區",
       "category": "中古屋",
-      "count": 8,
-      "totalPriceWan": 9628.014,
-      "totalAreaPing": 293.0771,
-      "avgUnitPriceWanPing": 32.851
+      "count": 15,
+      "totalPriceWan": 19416.035,
+      "totalAreaPing": 596.1882,
+      "avgUnitPriceWanPing": 32.567
     },
     {
       "month": "2026-09",
@@ -7083,11 +7263,20 @@
     {
       "month": "2026-09",
       "district": "大寮區",
+      "category": "5年內成屋",
+      "count": 1,
+      "totalPriceWan": 1243.0,
+      "totalAreaPing": 44.165,
+      "avgUnitPriceWanPing": 28.144
+    },
+    {
+      "month": "2026-09",
+      "district": "大寮區",
       "category": "中古屋",
-      "count": 4,
-      "totalPriceWan": 1722.997,
-      "totalAreaPing": 141.0527,
-      "avgUnitPriceWanPing": 12.215
+      "count": 5,
+      "totalPriceWan": 2372.994,
+      "totalAreaPing": 203.4434,
+      "avgUnitPriceWanPing": 11.664
     },
     {
       "month": "2026-09",
@@ -7111,19 +7300,19 @@
       "month": "2026-09",
       "district": "小港區",
       "category": "5年內成屋",
-      "count": 1,
-      "totalPriceWan": 1182.998,
-      "totalAreaPing": 35.5105,
-      "avgUnitPriceWanPing": 33.314
+      "count": 2,
+      "totalPriceWan": 2028.002,
+      "totalAreaPing": 66.1174,
+      "avgUnitPriceWanPing": 30.673
     },
     {
       "month": "2026-09",
       "district": "小港區",
       "category": "中古屋",
-      "count": 4,
-      "totalPriceWan": 2285.997,
-      "totalAreaPing": 120.5039,
-      "avgUnitPriceWanPing": 18.97
+      "count": 6,
+      "totalPriceWan": 4325.995,
+      "totalAreaPing": 225.4139,
+      "avgUnitPriceWanPing": 19.191
     },
     {
       "month": "2026-09",
@@ -7147,28 +7336,28 @@
       "month": "2026-09",
       "district": "岡山區",
       "category": "中古屋",
-      "count": 4,
-      "totalPriceWan": 3947.991,
-      "totalAreaPing": 190.2876,
-      "avgUnitPriceWanPing": 20.747
+      "count": 5,
+      "totalPriceWan": 4572.989,
+      "totalAreaPing": 229.7306,
+      "avgUnitPriceWanPing": 19.906
     },
     {
       "month": "2026-09",
       "district": "左營區",
       "category": "5年內成屋",
-      "count": 6,
-      "totalPriceWan": 8874.019,
-      "totalAreaPing": 222.1772,
-      "avgUnitPriceWanPing": 39.941
+      "count": 9,
+      "totalPriceWan": 13229.022,
+      "totalAreaPing": 324.6612,
+      "avgUnitPriceWanPing": 40.747
     },
     {
       "month": "2026-09",
       "district": "左營區",
       "category": "中古屋",
-      "count": 21,
-      "totalPriceWan": 24115.029,
-      "totalAreaPing": 834.7972,
-      "avgUnitPriceWanPing": 28.887
+      "count": 29,
+      "totalPriceWan": 32357.036,
+      "totalAreaPing": 1111.7934,
+      "avgUnitPriceWanPing": 29.103
     },
     {
       "month": "2026-09",
@@ -7192,10 +7381,10 @@
       "month": "2026-09",
       "district": "新興區",
       "category": "中古屋",
-      "count": 1,
-      "totalPriceWan": 350.002,
-      "totalAreaPing": 12.6203,
-      "avgUnitPriceWanPing": 27.733
+      "count": 5,
+      "totalPriceWan": 2765.011,
+      "totalAreaPing": 112.5542,
+      "avgUnitPriceWanPing": 24.566
     },
     {
       "month": "2026-09",
@@ -7208,21 +7397,30 @@
     },
     {
       "month": "2026-09",
+      "district": "梓官區",
+      "category": "中古屋",
+      "count": 1,
+      "totalPriceWan": 800.005,
+      "totalAreaPing": 52.4233,
+      "avgUnitPriceWanPing": 15.26
+    },
+    {
+      "month": "2026-09",
       "district": "楠梓區",
       "category": "5年內成屋",
-      "count": 5,
-      "totalPriceWan": 5555.991,
-      "totalAreaPing": 168.2233,
-      "avgUnitPriceWanPing": 33.027
+      "count": 10,
+      "totalPriceWan": 11626.007,
+      "totalAreaPing": 342.4119,
+      "avgUnitPriceWanPing": 33.953
     },
     {
       "month": "2026-09",
       "district": "楠梓區",
       "category": "中古屋",
-      "count": 15,
-      "totalPriceWan": 11983.979,
-      "totalAreaPing": 468.5907,
-      "avgUnitPriceWanPing": 25.575
+      "count": 21,
+      "totalPriceWan": 17118.991,
+      "totalAreaPing": 661.8912,
+      "avgUnitPriceWanPing": 25.864
     },
     {
       "month": "2026-09",
@@ -7237,19 +7435,19 @@
       "month": "2026-09",
       "district": "橋頭區",
       "category": "5年內成屋",
-      "count": 3,
-      "totalPriceWan": 5196.012,
-      "totalAreaPing": 128.8106,
-      "avgUnitPriceWanPing": 40.338
+      "count": 4,
+      "totalPriceWan": 7751.007,
+      "totalAreaPing": 191.5128,
+      "avgUnitPriceWanPing": 40.473
     },
     {
       "month": "2026-09",
       "district": "橋頭區",
       "category": "中古屋",
-      "count": 1,
-      "totalPriceWan": 329.997,
-      "totalAreaPing": 20.1072,
-      "avgUnitPriceWanPing": 16.412
+      "count": 2,
+      "totalPriceWan": 1529.997,
+      "totalAreaPing": 66.308,
+      "avgUnitPriceWanPing": 23.074
     },
     {
       "month": "2026-09",
@@ -7264,19 +7462,19 @@
       "month": "2026-09",
       "district": "苓雅區",
       "category": "5年內成屋",
-      "count": 10,
-      "totalPriceWan": 12849.002,
-      "totalAreaPing": 322.1928,
-      "avgUnitPriceWanPing": 39.88
+      "count": 15,
+      "totalPriceWan": 18741.017,
+      "totalAreaPing": 468.2549,
+      "avgUnitPriceWanPing": 40.023
     },
     {
       "month": "2026-09",
       "district": "苓雅區",
       "category": "中古屋",
-      "count": 15,
-      "totalPriceWan": 16002.978,
-      "totalAreaPing": 669.5324,
-      "avgUnitPriceWanPing": 23.902
+      "count": 18,
+      "totalPriceWan": 18472.974,
+      "totalAreaPing": 758.5158,
+      "avgUnitPriceWanPing": 24.354
     },
     {
       "month": "2026-09",
@@ -7286,6 +7484,15 @@
       "totalPriceWan": 13261.009,
       "totalAreaPing": 327.8102,
       "avgUnitPriceWanPing": 40.453
+    },
+    {
+      "month": "2026-09",
+      "district": "路竹區",
+      "category": "5年內成屋",
+      "count": 1,
+      "totalPriceWan": 920.002,
+      "totalAreaPing": 36.5632,
+      "avgUnitPriceWanPing": 25.162
     },
     {
       "month": "2026-09",
@@ -7309,19 +7516,19 @@
       "month": "2026-09",
       "district": "鳳山區",
       "category": "5年內成屋",
-      "count": 12,
-      "totalPriceWan": 14535.998,
-      "totalAreaPing": 475.89,
-      "avgUnitPriceWanPing": 30.545
+      "count": 17,
+      "totalPriceWan": 20398.983,
+      "totalAreaPing": 665.137,
+      "avgUnitPriceWanPing": 30.669
     },
     {
       "month": "2026-09",
       "district": "鳳山區",
       "category": "中古屋",
-      "count": 13,
-      "totalPriceWan": 11403.002,
-      "totalAreaPing": 543.1509,
-      "avgUnitPriceWanPing": 20.994
+      "count": 17,
+      "totalPriceWan": 15868.995,
+      "totalAreaPing": 721.03,
+      "avgUnitPriceWanPing": 22.009
     },
     {
       "month": "2026-09",
@@ -7345,19 +7552,19 @@
       "month": "2026-09",
       "district": "鼓山區",
       "category": "5年內成屋",
-      "count": 1,
-      "totalPriceWan": 1225.001,
-      "totalAreaPing": 28.9281,
-      "avgUnitPriceWanPing": 42.346
+      "count": 5,
+      "totalPriceWan": 6020.998,
+      "totalAreaPing": 143.4879,
+      "avgUnitPriceWanPing": 41.962
     },
     {
       "month": "2026-09",
       "district": "鼓山區",
       "category": "中古屋",
-      "count": 16,
-      "totalPriceWan": 25945.991,
-      "totalAreaPing": 756.6312,
-      "avgUnitPriceWanPing": 34.291
+      "count": 25,
+      "totalPriceWan": 38180.017,
+      "totalAreaPing": 1137.0582,
+      "avgUnitPriceWanPing": 33.578
     },
     {
       "month": "2026-09",
@@ -7372,28 +7579,37 @@
       "month": "2026-10",
       "district": "三民區",
       "category": "5年內成屋",
-      "count": 1,
-      "totalPriceWan": 1006.003,
-      "totalAreaPing": 26.9225,
-      "avgUnitPriceWanPing": 37.367
+      "count": 3,
+      "totalPriceWan": 3346.004,
+      "totalAreaPing": 90.7016,
+      "avgUnitPriceWanPing": 36.89
     },
     {
       "month": "2026-10",
       "district": "三民區",
       "category": "中古屋",
-      "count": 3,
-      "totalPriceWan": 1897.991,
-      "totalAreaPing": 101.0048,
-      "avgUnitPriceWanPing": 18.791
+      "count": 9,
+      "totalPriceWan": 5472.996,
+      "totalAreaPing": 275.4626,
+      "avgUnitPriceWanPing": 19.868
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "category": "預售屋",
+      "count": 11,
+      "totalPriceWan": 17317.999,
+      "totalAreaPing": 369.7216,
+      "avgUnitPriceWanPing": 46.841
     },
     {
       "month": "2026-10",
       "district": "仁武區",
       "category": "5年內成屋",
-      "count": 1,
-      "totalPriceWan": 853.999,
-      "totalAreaPing": 27.8693,
-      "avgUnitPriceWanPing": 30.643
+      "count": 2,
+      "totalPriceWan": 1843.995,
+      "totalAreaPing": 63.044,
+      "avgUnitPriceWanPing": 29.249
     },
     {
       "month": "2026-10",
@@ -7406,21 +7622,75 @@
     },
     {
       "month": "2026-10",
+      "district": "仁武區",
+      "category": "預售屋",
+      "count": 1,
+      "totalPriceWan": 1155.0,
+      "totalAreaPing": 34.9115,
+      "avgUnitPriceWanPing": 33.084
+    },
+    {
+      "month": "2026-10",
       "district": "前金區",
       "category": "中古屋",
-      "count": 1,
-      "totalPriceWan": 109.999,
-      "totalAreaPing": 8.5729,
-      "avgUnitPriceWanPing": 12.831
+      "count": 2,
+      "totalPriceWan": 699.999,
+      "totalAreaPing": 30.8006,
+      "avgUnitPriceWanPing": 22.727
+    },
+    {
+      "month": "2026-10",
+      "district": "前金區",
+      "category": "預售屋",
+      "count": 4,
+      "totalPriceWan": 8415.003,
+      "totalAreaPing": 158.4162,
+      "avgUnitPriceWanPing": 53.12
+    },
+    {
+      "month": "2026-10",
+      "district": "前鎮區",
+      "category": "5年內成屋",
+      "count": 2,
+      "totalPriceWan": 2808.001,
+      "totalAreaPing": 74.412,
+      "avgUnitPriceWanPing": 37.736
     },
     {
       "month": "2026-10",
       "district": "前鎮區",
       "category": "中古屋",
+      "count": 4,
+      "totalPriceWan": 5286.004,
+      "totalAreaPing": 181.987,
+      "avgUnitPriceWanPing": 29.046
+    },
+    {
+      "month": "2026-10",
+      "district": "前鎮區",
+      "category": "預售屋",
+      "count": 16,
+      "totalPriceWan": 19414.009,
+      "totalAreaPing": 468.4757,
+      "avgUnitPriceWanPing": 41.441
+    },
+    {
+      "month": "2026-10",
+      "district": "大寮區",
+      "category": "預售屋",
       "count": 2,
-      "totalPriceWan": 1436.0,
-      "totalAreaPing": 51.0681,
-      "avgUnitPriceWanPing": 28.119
+      "totalPriceWan": 1453.996,
+      "totalAreaPing": 50.9652,
+      "avgUnitPriceWanPing": 28.529
+    },
+    {
+      "month": "2026-10",
+      "district": "大樹區",
+      "category": "中古屋",
+      "count": 1,
+      "totalPriceWan": 430.003,
+      "totalAreaPing": 29.0491,
+      "avgUnitPriceWanPing": 14.803
     },
     {
       "month": "2026-10",
@@ -7435,37 +7705,82 @@
       "month": "2026-10",
       "district": "小港區",
       "category": "5年內成屋",
-      "count": 1,
-      "totalPriceWan": 809.998,
-      "totalAreaPing": 31.6929,
-      "avgUnitPriceWanPing": 25.558
+      "count": 2,
+      "totalPriceWan": 1650.001,
+      "totalAreaPing": 63.0592,
+      "avgUnitPriceWanPing": 26.166
+    },
+    {
+      "month": "2026-10",
+      "district": "左營區",
+      "category": "5年內成屋",
+      "count": 2,
+      "totalPriceWan": 2180.002,
+      "totalAreaPing": 54.3835,
+      "avgUnitPriceWanPing": 40.086
     },
     {
       "month": "2026-10",
       "district": "左營區",
       "category": "中古屋",
-      "count": 2,
-      "totalPriceWan": 1369.995,
-      "totalAreaPing": 55.784,
-      "avgUnitPriceWanPing": 24.559
+      "count": 7,
+      "totalPriceWan": 6856.001,
+      "totalAreaPing": 250.715,
+      "avgUnitPriceWanPing": 27.346
+    },
+    {
+      "month": "2026-10",
+      "district": "左營區",
+      "category": "預售屋",
+      "count": 5,
+      "totalPriceWan": 6004.006,
+      "totalAreaPing": 164.1093,
+      "avgUnitPriceWanPing": 36.585
+    },
+    {
+      "month": "2026-10",
+      "district": "新興區",
+      "category": "5年內成屋",
+      "count": 1,
+      "totalPriceWan": 1000.003,
+      "totalAreaPing": 22.993,
+      "avgUnitPriceWanPing": 43.492
     },
     {
       "month": "2026-10",
       "district": "新興區",
       "category": "中古屋",
+      "count": 2,
+      "totalPriceWan": 495.0,
+      "totalAreaPing": 20.6608,
+      "avgUnitPriceWanPing": 23.958
+    },
+    {
+      "month": "2026-10",
+      "district": "新興區",
+      "category": "預售屋",
+      "count": 4,
+      "totalPriceWan": 4402.998,
+      "totalAreaPing": 98.7814,
+      "avgUnitPriceWanPing": 44.573
+    },
+    {
+      "month": "2026-10",
+      "district": "梓官區",
+      "category": "中古屋",
       "count": 1,
-      "totalPriceWan": 324.999,
-      "totalAreaPing": 12.5144,
-      "avgUnitPriceWanPing": 25.97
+      "totalPriceWan": 230.002,
+      "totalAreaPing": 13.8696,
+      "avgUnitPriceWanPing": 16.583
     },
     {
       "month": "2026-10",
       "district": "楠梓區",
       "category": "5年內成屋",
-      "count": 2,
-      "totalPriceWan": 2921.999,
-      "totalAreaPing": 78.8255,
-      "avgUnitPriceWanPing": 37.069
+      "count": 4,
+      "totalPriceWan": 5185.004,
+      "totalAreaPing": 143.8085,
+      "avgUnitPriceWanPing": 36.055
     },
     {
       "month": "2026-10",
@@ -7475,6 +7790,33 @@
       "totalPriceWan": 1697.991,
       "totalAreaPing": 69.7898,
       "avgUnitPriceWanPing": 24.33
+    },
+    {
+      "month": "2026-10",
+      "district": "楠梓區",
+      "category": "預售屋",
+      "count": 4,
+      "totalPriceWan": 3564.995,
+      "totalAreaPing": 93.5239,
+      "avgUnitPriceWanPing": 38.119
+    },
+    {
+      "month": "2026-10",
+      "district": "橋頭區",
+      "category": "5年內成屋",
+      "count": 2,
+      "totalPriceWan": 4030.002,
+      "totalAreaPing": 101.1681,
+      "avgUnitPriceWanPing": 39.835
+    },
+    {
+      "month": "2026-10",
+      "district": "橋頭區",
+      "category": "中古屋",
+      "count": 2,
+      "totalPriceWan": 1380.002,
+      "totalAreaPing": 67.3577,
+      "avgUnitPriceWanPing": 20.488
     },
     {
       "month": "2026-10",
@@ -7488,20 +7830,74 @@
     {
       "month": "2026-10",
       "district": "苓雅區",
+      "category": "5年內成屋",
+      "count": 1,
+      "totalPriceWan": 933.003,
+      "totalAreaPing": 22.8115,
+      "avgUnitPriceWanPing": 40.9
+    },
+    {
+      "month": "2026-10",
+      "district": "苓雅區",
       "category": "中古屋",
+      "count": 3,
+      "totalPriceWan": 2630.002,
+      "totalAreaPing": 116.5896,
+      "avgUnitPriceWanPing": 22.558
+    },
+    {
+      "month": "2026-10",
+      "district": "苓雅區",
+      "category": "預售屋",
+      "count": 6,
+      "totalPriceWan": 7927.996,
+      "totalAreaPing": 199.0027,
+      "avgUnitPriceWanPing": 39.839
+    },
+    {
+      "month": "2026-10",
+      "district": "鳥松區",
+      "category": "中古屋",
+      "count": 1,
+      "totalPriceWan": 200.0,
+      "totalAreaPing": 13.186,
+      "avgUnitPriceWanPing": 15.168
+    },
+    {
+      "month": "2026-10",
+      "district": "鳳山區",
+      "category": "5年內成屋",
       "count": 2,
-      "totalPriceWan": 1630.004,
-      "totalAreaPing": 68.5677,
-      "avgUnitPriceWanPing": 23.772
+      "totalPriceWan": 1769.007,
+      "totalAreaPing": 48.7842,
+      "avgUnitPriceWanPing": 36.262
     },
     {
       "month": "2026-10",
       "district": "鳳山區",
       "category": "中古屋",
-      "count": 2,
-      "totalPriceWan": 1426.0,
-      "totalAreaPing": 55.3908,
-      "avgUnitPriceWanPing": 25.744
+      "count": 3,
+      "totalPriceWan": 3005.995,
+      "totalAreaPing": 104.3444,
+      "avgUnitPriceWanPing": 28.808
+    },
+    {
+      "month": "2026-10",
+      "district": "鳳山區",
+      "category": "預售屋",
+      "count": 3,
+      "totalPriceWan": 3383.998,
+      "totalAreaPing": 114.1363,
+      "avgUnitPriceWanPing": 29.649
+    },
+    {
+      "month": "2026-10",
+      "district": "鹽埕區",
+      "category": "中古屋",
+      "count": 1,
+      "totalPriceWan": 173.001,
+      "totalAreaPing": 9.1204,
+      "avgUnitPriceWanPing": 18.969
     },
     {
       "month": "2026-10",
@@ -7511,6 +7907,24 @@
       "totalPriceWan": 1105.005,
       "totalAreaPing": 28.9281,
       "avgUnitPriceWanPing": 38.198
+    },
+    {
+      "month": "2026-10",
+      "district": "鼓山區",
+      "category": "中古屋",
+      "count": 4,
+      "totalPriceWan": 7596.02,
+      "totalAreaPing": 202.1275,
+      "avgUnitPriceWanPing": 37.58
+    },
+    {
+      "month": "2026-10",
+      "district": "鼓山區",
+      "category": "預售屋",
+      "count": 4,
+      "totalPriceWan": 7591.003,
+      "totalAreaPing": 115.4007,
+      "avgUnitPriceWanPing": 65.78
     }
   ],
   "projectRankings": [
@@ -10893,6 +11307,266 @@
       "totalAreaPing": 36.9927,
       "avgUnitPriceWanPing": 33.25,
       "rankInMonth": 34
+    },
+    {
+      "month": "2026-10",
+      "district": "前鎮區",
+      "projectName": "亞灣205",
+      "count": 16,
+      "totalPriceWan": 19414.009,
+      "totalAreaPing": 468.4757,
+      "avgUnitPriceWanPing": 41.441,
+      "rankInMonth": 1
+    },
+    {
+      "month": "2026-10",
+      "district": "前金區",
+      "projectName": "星峰匯",
+      "count": 4,
+      "totalPriceWan": 8415.003,
+      "totalAreaPing": 158.4162,
+      "avgUnitPriceWanPing": 53.12,
+      "rankInMonth": 2
+    },
+    {
+      "month": "2026-10",
+      "district": "新興區",
+      "projectName": "華雄明日之星",
+      "count": 4,
+      "totalPriceWan": 4402.998,
+      "totalAreaPing": 98.7814,
+      "avgUnitPriceWanPing": 44.573,
+      "rankInMonth": 3
+    },
+    {
+      "month": "2026-10",
+      "district": "左營區",
+      "projectName": "京城文學苑II",
+      "count": 3,
+      "totalPriceWan": 4455.0,
+      "totalAreaPing": 107.1758,
+      "avgUnitPriceWanPing": 41.567,
+      "rankInMonth": 4
+    },
+    {
+      "month": "2026-10",
+      "district": "苓雅區",
+      "projectName": "京城舞極",
+      "count": 3,
+      "totalPriceWan": 4289.995,
+      "totalAreaPing": 123.4079,
+      "avgUnitPriceWanPing": 34.763,
+      "rankInMonth": 5
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "projectName": "中川月亮灣",
+      "count": 2,
+      "totalPriceWan": 2780.998,
+      "totalAreaPing": 59.4473,
+      "avgUnitPriceWanPing": 46.781,
+      "rankInMonth": 6
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "projectName": "善寬UNI",
+      "count": 2,
+      "totalPriceWan": 2154.998,
+      "totalAreaPing": 47.7012,
+      "avgUnitPriceWanPing": 45.177,
+      "rankInMonth": 7
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "projectName": "國泰明誠",
+      "count": 2,
+      "totalPriceWan": 3997.0,
+      "totalAreaPing": 77.198,
+      "avgUnitPriceWanPing": 51.776,
+      "rankInMonth": 8
+    },
+    {
+      "month": "2026-10",
+      "district": "左營區",
+      "projectName": "鑫高鐵Ⅲ",
+      "count": 2,
+      "totalPriceWan": 1549.007,
+      "totalAreaPing": 56.9335,
+      "avgUnitPriceWanPing": 27.207,
+      "rankInMonth": 9
+    },
+    {
+      "month": "2026-10",
+      "district": "楠梓區",
+      "projectName": "以學MDT",
+      "count": 2,
+      "totalPriceWan": 1899.995,
+      "totalAreaPing": 51.4432,
+      "avgUnitPriceWanPing": 36.934,
+      "rankInMonth": 10
+    },
+    {
+      "month": "2026-10",
+      "district": "楠梓區",
+      "projectName": "遠雄蘴靚",
+      "count": 2,
+      "totalPriceWan": 1665.0,
+      "totalAreaPing": 42.0808,
+      "avgUnitPriceWanPing": 39.567,
+      "rankInMonth": 11
+    },
+    {
+      "month": "2026-10",
+      "district": "苓雅區",
+      "projectName": "亞灣匯",
+      "count": 2,
+      "totalPriceWan": 2478.001,
+      "totalAreaPing": 50.4147,
+      "avgUnitPriceWanPing": 49.152,
+      "rankInMonth": 12
+    },
+    {
+      "month": "2026-10",
+      "district": "鳳山區",
+      "projectName": "吉隆森暘",
+      "count": 2,
+      "totalPriceWan": 2313.998,
+      "totalAreaPing": 77.1436,
+      "avgUnitPriceWanPing": 29.996,
+      "rankInMonth": 13
+    },
+    {
+      "month": "2026-10",
+      "district": "鼓山區",
+      "projectName": "國揚鉑御",
+      "count": 2,
+      "totalPriceWan": 4406.003,
+      "totalAreaPing": 61.5315,
+      "avgUnitPriceWanPing": 71.606,
+      "rankInMonth": 14
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "projectName": "和築豐彩",
+      "count": 1,
+      "totalPriceWan": 920.002,
+      "totalAreaPing": 24.7233,
+      "avgUnitPriceWanPing": 37.212,
+      "rankInMonth": 15
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "projectName": "慶旺美都高峰會",
+      "count": 1,
+      "totalPriceWan": 3169.993,
+      "totalAreaPing": 68.9337,
+      "avgUnitPriceWanPing": 45.986,
+      "rankInMonth": 16
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "projectName": "遠雄峰蘊",
+      "count": 1,
+      "totalPriceWan": 1183.003,
+      "totalAreaPing": 24.563,
+      "avgUnitPriceWanPing": 48.162,
+      "rankInMonth": 17
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "projectName": "遠雄沐蘊",
+      "count": 1,
+      "totalPriceWan": 2148.005,
+      "totalAreaPing": 40.5955,
+      "avgUnitPriceWanPing": 52.912,
+      "rankInMonth": 18
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "projectName": "開遠MAX",
+      "count": 1,
+      "totalPriceWan": 964.0,
+      "totalAreaPing": 26.5595,
+      "avgUnitPriceWanPing": 36.296,
+      "rankInMonth": 19
+    },
+    {
+      "month": "2026-10",
+      "district": "仁武區",
+      "projectName": "佳鋐雄湛",
+      "count": 1,
+      "totalPriceWan": 1155.0,
+      "totalAreaPing": 34.9115,
+      "avgUnitPriceWanPing": 33.084,
+      "rankInMonth": 20
+    },
+    {
+      "month": "2026-10",
+      "district": "大寮區",
+      "projectName": "上學境",
+      "count": 1,
+      "totalPriceWan": 677.999,
+      "totalAreaPing": 24.7687,
+      "avgUnitPriceWanPing": 27.373,
+      "rankInMonth": 21
+    },
+    {
+      "month": "2026-10",
+      "district": "大寮區",
+      "projectName": "吉隆天曜",
+      "count": 1,
+      "totalPriceWan": 775.997,
+      "totalAreaPing": 26.1965,
+      "avgUnitPriceWanPing": 29.622,
+      "rankInMonth": 22
+    },
+    {
+      "month": "2026-10",
+      "district": "苓雅區",
+      "projectName": "文化星匯",
+      "count": 1,
+      "totalPriceWan": 1159.999,
+      "totalAreaPing": 25.1801,
+      "avgUnitPriceWanPing": 46.068,
+      "rankInMonth": 23
+    },
+    {
+      "month": "2026-10",
+      "district": "鳳山區",
+      "projectName": "花町院",
+      "count": 1,
+      "totalPriceWan": 1070.001,
+      "totalAreaPing": 36.9927,
+      "avgUnitPriceWanPing": 28.925,
+      "rankInMonth": 24
+    },
+    {
+      "month": "2026-10",
+      "district": "鼓山區",
+      "projectName": "友眾16青砥",
+      "count": 1,
+      "totalPriceWan": 1260.0,
+      "totalAreaPing": 19.4538,
+      "avgUnitPriceWanPing": 64.769,
+      "rankInMonth": 25
+    },
+    {
+      "month": "2026-10",
+      "district": "鼓山區",
+      "projectName": "耀美術",
+      "count": 1,
+      "totalPriceWan": 1925.0,
+      "totalAreaPing": 34.4154,
+      "avgUnitPriceWanPing": 55.934,
+      "rankInMonth": 26
     }
   ],
   "buildingRankings": [
@@ -12828,6 +13502,16 @@
     },
     {
       "month": "2026-04",
+      "district": "小港區",
+      "category": "5年內成屋",
+      "buildingName": "和築親親",
+      "count": 1,
+      "totalPriceWan": 1099.996,
+      "totalAreaPing": 47.5349,
+      "avgUnitPriceWanPing": 23.141
+    },
+    {
+      "month": "2026-04",
       "district": "左營區",
       "category": "5年內成屋",
       "buildingName": "鑫悅",
@@ -13148,6 +13832,16 @@
     },
     {
       "month": "2026-04",
+      "district": "小港區",
+      "category": "成屋",
+      "buildingName": "和築親親",
+      "count": 1,
+      "totalPriceWan": 1099.996,
+      "totalAreaPing": 47.5349,
+      "avgUnitPriceWanPing": 23.141
+    },
+    {
+      "month": "2026-04",
       "district": "左營區",
       "category": "成屋",
       "buildingName": "綠翡翠",
@@ -15058,6 +15752,16 @@
     },
     {
       "month": "2026-07",
+      "district": "仁武區",
+      "category": "5年內成屋",
+      "buildingName": "多城市II",
+      "count": 1,
+      "totalPriceWan": 870.004,
+      "totalAreaPing": 27.8724,
+      "avgUnitPriceWanPing": 31.214
+    },
+    {
+      "month": "2026-07",
       "district": "前金區",
       "category": "5年內成屋",
       "buildingName": "尊邑璞臻",
@@ -15438,6 +16142,16 @@
     },
     {
       "month": "2026-07",
+      "district": "仁武區",
+      "category": "成屋",
+      "buildingName": "多城市II",
+      "count": 1,
+      "totalPriceWan": 870.004,
+      "totalAreaPing": 27.8724,
+      "avgUnitPriceWanPing": 31.214
+    },
+    {
+      "month": "2026-07",
       "district": "前金區",
       "category": "成屋",
       "buildingName": "尊邑璞臻",
@@ -15631,10 +16345,10 @@
       "district": "三民區",
       "category": "5年內成屋",
       "buildingName": "宏森·綻",
-      "count": 3,
-      "totalPriceWan": 6313.994,
-      "totalAreaPing": 136.4578,
-      "avgUnitPriceWanPing": 46.271
+      "count": 4,
+      "totalPriceWan": 7686.997,
+      "totalAreaPing": 172.5853,
+      "avgUnitPriceWanPing": 44.54
     },
     {
       "month": "2026-08",
@@ -15655,6 +16369,16 @@
       "totalPriceWan": 5686.009,
       "totalAreaPing": 148.2492,
       "avgUnitPriceWanPing": 38.354
+    },
+    {
+      "month": "2026-08",
+      "district": "鳳山區",
+      "category": "5年內成屋",
+      "buildingName": "微笑城堡",
+      "count": 3,
+      "totalPriceWan": 5697.994,
+      "totalAreaPing": 158.2287,
+      "avgUnitPriceWanPing": 36.011
     },
     {
       "month": "2026-08",
@@ -15688,6 +16412,16 @@
     },
     {
       "month": "2026-08",
+      "district": "左營區",
+      "category": "5年內成屋",
+      "buildingName": "高鐵SONG",
+      "count": 2,
+      "totalPriceWan": 2526.008,
+      "totalAreaPing": 62.0488,
+      "avgUnitPriceWanPing": 40.71
+    },
+    {
+      "month": "2026-08",
       "district": "楠梓區",
       "category": "5年內成屋",
       "buildingName": "琢萃",
@@ -15708,16 +16442,6 @@
     },
     {
       "month": "2026-08",
-      "district": "鳳山區",
-      "category": "5年內成屋",
-      "buildingName": "微笑城堡",
-      "count": 2,
-      "totalPriceWan": 4037.999,
-      "totalAreaPing": 110.0707,
-      "avgUnitPriceWanPing": 36.686
-    },
-    {
-      "month": "2026-08",
       "district": "三民區",
       "category": "5年內成屋",
       "buildingName": "登豐29",
@@ -15735,6 +16459,16 @@
       "totalPriceWan": 1845.007,
       "totalAreaPing": 46.8119,
       "avgUnitPriceWanPing": 39.413
+    },
+    {
+      "month": "2026-08",
+      "district": "三民區",
+      "category": "5年內成屋",
+      "buildingName": "耘朗",
+      "count": 1,
+      "totalPriceWan": 1640.001,
+      "totalAreaPing": 40.6167,
+      "avgUnitPriceWanPing": 40.378
     },
     {
       "month": "2026-08",
@@ -15805,16 +16539,6 @@
       "totalPriceWan": 838.0,
       "totalAreaPing": 24.1304,
       "avgUnitPriceWanPing": 34.728
-    },
-    {
-      "month": "2026-08",
-      "district": "左營區",
-      "category": "5年內成屋",
-      "buildingName": "高鐵SONG",
-      "count": 1,
-      "totalPriceWan": 1606.004,
-      "totalAreaPing": 39.6003,
-      "avgUnitPriceWanPing": 40.555
     },
     {
       "month": "2026-08",
@@ -15895,6 +16619,16 @@
       "totalPriceWan": 2099.997,
       "totalAreaPing": 51.2133,
       "avgUnitPriceWanPing": 41.005
+    },
+    {
+      "month": "2026-08",
+      "district": "鳳山區",
+      "category": "5年內成屋",
+      "buildingName": "東京都",
+      "count": 1,
+      "totalPriceWan": 1005.005,
+      "totalAreaPing": 28.7889,
+      "avgUnitPriceWanPing": 34.909
     },
     {
       "month": "2026-08",
@@ -15931,10 +16665,10 @@
       "district": "三民區",
       "category": "成屋",
       "buildingName": "宏森·綻",
-      "count": 3,
-      "totalPriceWan": 6313.994,
-      "totalAreaPing": 136.4578,
-      "avgUnitPriceWanPing": 46.271
+      "count": 4,
+      "totalPriceWan": 7686.997,
+      "totalAreaPing": 172.5853,
+      "avgUnitPriceWanPing": 44.54
     },
     {
       "month": "2026-08",
@@ -15955,6 +16689,16 @@
       "totalPriceWan": 5686.009,
       "totalAreaPing": 148.2492,
       "avgUnitPriceWanPing": 38.354
+    },
+    {
+      "month": "2026-08",
+      "district": "鳳山區",
+      "category": "成屋",
+      "buildingName": "微笑城堡",
+      "count": 3,
+      "totalPriceWan": 5697.994,
+      "totalAreaPing": 158.2287,
+      "avgUnitPriceWanPing": 36.011
     },
     {
       "month": "2026-08",
@@ -15988,6 +16732,16 @@
     },
     {
       "month": "2026-08",
+      "district": "左營區",
+      "category": "成屋",
+      "buildingName": "高鐵SONG",
+      "count": 2,
+      "totalPriceWan": 2526.008,
+      "totalAreaPing": 62.0488,
+      "avgUnitPriceWanPing": 40.71
+    },
+    {
+      "month": "2026-08",
       "district": "楠梓區",
       "category": "成屋",
       "buildingName": "琢萃",
@@ -16008,16 +16762,6 @@
     },
     {
       "month": "2026-08",
-      "district": "鳳山區",
-      "category": "成屋",
-      "buildingName": "微笑城堡",
-      "count": 2,
-      "totalPriceWan": 4037.999,
-      "totalAreaPing": 110.0707,
-      "avgUnitPriceWanPing": 36.686
-    },
-    {
-      "month": "2026-08",
       "district": "三民區",
       "category": "成屋",
       "buildingName": "登豐29",
@@ -16035,6 +16779,16 @@
       "totalPriceWan": 1845.007,
       "totalAreaPing": 46.8119,
       "avgUnitPriceWanPing": 39.413
+    },
+    {
+      "month": "2026-08",
+      "district": "三民區",
+      "category": "成屋",
+      "buildingName": "耘朗",
+      "count": 1,
+      "totalPriceWan": 1640.001,
+      "totalAreaPing": 40.6167,
+      "avgUnitPriceWanPing": 40.378
     },
     {
       "month": "2026-08",
@@ -16105,16 +16859,6 @@
       "totalPriceWan": 838.0,
       "totalAreaPing": 24.1304,
       "avgUnitPriceWanPing": 34.728
-    },
-    {
-      "month": "2026-08",
-      "district": "左營區",
-      "category": "成屋",
-      "buildingName": "高鐵SONG",
-      "count": 1,
-      "totalPriceWan": 1606.004,
-      "totalAreaPing": 39.6003,
-      "avgUnitPriceWanPing": 40.555
     },
     {
       "month": "2026-08",
@@ -16200,6 +16944,16 @@
       "month": "2026-08",
       "district": "鳳山區",
       "category": "成屋",
+      "buildingName": "東京都",
+      "count": 1,
+      "totalPriceWan": 1005.005,
+      "totalAreaPing": 28.7889,
+      "avgUnitPriceWanPing": 34.909
+    },
+    {
+      "month": "2026-08",
+      "district": "鳳山區",
+      "category": "成屋",
       "buildingName": "清朗",
       "count": 1,
       "totalPriceWan": 1349.994,
@@ -16221,10 +16975,30 @@
       "district": "三民區",
       "category": "5年內成屋",
       "buildingName": "聚丰景",
+      "count": 3,
+      "totalPriceWan": 4309.999,
+      "totalAreaPing": 102.5082,
+      "avgUnitPriceWanPing": 42.045
+    },
+    {
+      "month": "2026-09",
+      "district": "三民區",
+      "category": "5年內成屋",
+      "buildingName": "日大擁河",
       "count": 2,
-      "totalPriceWan": 3009.998,
-      "totalAreaPing": 70.0318,
-      "avgUnitPriceWanPing": 42.98
+      "totalPriceWan": 2753.0,
+      "totalAreaPing": 84.9965,
+      "avgUnitPriceWanPing": 32.39
+    },
+    {
+      "month": "2026-09",
+      "district": "左營區",
+      "category": "5年內成屋",
+      "buildingName": "高鐵SONG",
+      "count": 2,
+      "totalPriceWan": 2350.994,
+      "totalAreaPing": 61.9944,
+      "avgUnitPriceWanPing": 37.923
     },
     {
       "month": "2026-09",
@@ -16235,6 +17009,26 @@
       "totalPriceWan": 2755.0,
       "totalAreaPing": 100.1578,
       "avgUnitPriceWanPing": 27.507
+    },
+    {
+      "month": "2026-09",
+      "district": "三民區",
+      "category": "5年內成屋",
+      "buildingName": "宏森·綻",
+      "count": 1,
+      "totalPriceWan": 1392.996,
+      "totalAreaPing": 36.1276,
+      "avgUnitPriceWanPing": 38.558
+    },
+    {
+      "month": "2026-09",
+      "district": "三民區",
+      "category": "5年內成屋",
+      "buildingName": "登豐29",
+      "count": 1,
+      "totalPriceWan": 865.998,
+      "totalAreaPing": 22.1218,
+      "avgUnitPriceWanPing": 39.147
     },
     {
       "month": "2026-09",
@@ -16290,21 +17084,21 @@
       "month": "2026-09",
       "district": "小港區",
       "category": "5年內成屋",
+      "buildingName": "和築親親",
+      "count": 1,
+      "totalPriceWan": 845.005,
+      "totalAreaPing": 30.607,
+      "avgUnitPriceWanPing": 27.608
+    },
+    {
+      "month": "2026-09",
+      "district": "小港區",
+      "category": "5年內成屋",
       "buildingName": "百達宏邸",
       "count": 1,
       "totalPriceWan": 1182.998,
       "totalAreaPing": 35.5105,
       "avgUnitPriceWanPing": 33.314
-    },
-    {
-      "month": "2026-09",
-      "district": "左營區",
-      "category": "5年內成屋",
-      "buildingName": "高鐵SONG",
-      "count": 1,
-      "totalPriceWan": 846.0,
-      "totalAreaPing": 22.3941,
-      "avgUnitPriceWanPing": 37.778
     },
     {
       "month": "2026-09",
@@ -16325,16 +17119,56 @@
       "totalPriceWan": 1560.003,
       "totalAreaPing": 40.6832,
       "avgUnitPriceWanPing": 38.345
+    },
+    {
+      "month": "2026-09",
+      "district": "楠梓區",
+      "category": "5年內成屋",
+      "buildingName": "都薈綻",
+      "count": 1,
+      "totalPriceWan": 1831.005,
+      "totalAreaPing": 47.2082,
+      "avgUnitPriceWanPing": 38.786
+    },
+    {
+      "month": "2026-09",
+      "district": "橋頭區",
+      "category": "5年內成屋",
+      "buildingName": "森花園",
+      "count": 1,
+      "totalPriceWan": 2554.995,
+      "totalAreaPing": 62.7022,
+      "avgUnitPriceWanPing": 40.748
     },
     {
       "month": "2026-09",
       "district": "三民區",
       "category": "成屋",
       "buildingName": "聚丰景",
+      "count": 3,
+      "totalPriceWan": 4309.999,
+      "totalAreaPing": 102.5082,
+      "avgUnitPriceWanPing": 42.045
+    },
+    {
+      "month": "2026-09",
+      "district": "三民區",
+      "category": "成屋",
+      "buildingName": "日大擁河",
       "count": 2,
-      "totalPriceWan": 3009.998,
-      "totalAreaPing": 70.0318,
-      "avgUnitPriceWanPing": 42.98
+      "totalPriceWan": 2753.0,
+      "totalAreaPing": 84.9965,
+      "avgUnitPriceWanPing": 32.39
+    },
+    {
+      "month": "2026-09",
+      "district": "左營區",
+      "category": "成屋",
+      "buildingName": "高鐵SONG",
+      "count": 2,
+      "totalPriceWan": 2350.994,
+      "totalAreaPing": 61.9944,
+      "avgUnitPriceWanPing": 37.923
     },
     {
       "month": "2026-09",
@@ -16345,6 +17179,26 @@
       "totalPriceWan": 2755.0,
       "totalAreaPing": 100.1578,
       "avgUnitPriceWanPing": 27.507
+    },
+    {
+      "month": "2026-09",
+      "district": "三民區",
+      "category": "成屋",
+      "buildingName": "宏森·綻",
+      "count": 1,
+      "totalPriceWan": 1392.996,
+      "totalAreaPing": 36.1276,
+      "avgUnitPriceWanPing": 38.558
+    },
+    {
+      "month": "2026-09",
+      "district": "三民區",
+      "category": "成屋",
+      "buildingName": "登豐29",
+      "count": 1,
+      "totalPriceWan": 865.998,
+      "totalAreaPing": 22.1218,
+      "avgUnitPriceWanPing": 39.147
     },
     {
       "month": "2026-09",
@@ -16400,21 +17254,21 @@
       "month": "2026-09",
       "district": "小港區",
       "category": "成屋",
+      "buildingName": "和築親親",
+      "count": 1,
+      "totalPriceWan": 845.005,
+      "totalAreaPing": 30.607,
+      "avgUnitPriceWanPing": 27.608
+    },
+    {
+      "month": "2026-09",
+      "district": "小港區",
+      "category": "成屋",
       "buildingName": "百達宏邸",
       "count": 1,
       "totalPriceWan": 1182.998,
       "totalAreaPing": 35.5105,
       "avgUnitPriceWanPing": 33.314
-    },
-    {
-      "month": "2026-09",
-      "district": "左營區",
-      "category": "成屋",
-      "buildingName": "高鐵SONG",
-      "count": 1,
-      "totalPriceWan": 846.0,
-      "totalAreaPing": 22.3941,
-      "avgUnitPriceWanPing": 37.778
     },
     {
       "month": "2026-09",
@@ -16437,6 +17291,56 @@
       "avgUnitPriceWanPing": 38.345
     },
     {
+      "month": "2026-09",
+      "district": "楠梓區",
+      "category": "成屋",
+      "buildingName": "都薈綻",
+      "count": 1,
+      "totalPriceWan": 1831.005,
+      "totalAreaPing": 47.2082,
+      "avgUnitPriceWanPing": 38.786
+    },
+    {
+      "month": "2026-09",
+      "district": "橋頭區",
+      "category": "成屋",
+      "buildingName": "森花園",
+      "count": 1,
+      "totalPriceWan": 2554.995,
+      "totalAreaPing": 62.7022,
+      "avgUnitPriceWanPing": 40.748
+    },
+    {
+      "month": "2026-10",
+      "district": "橋頭區",
+      "category": "5年內成屋",
+      "buildingName": "森花園",
+      "count": 2,
+      "totalPriceWan": 4030.002,
+      "totalAreaPing": 101.1681,
+      "avgUnitPriceWanPing": 39.835
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "category": "5年內成屋",
+      "buildingName": "聚丰景",
+      "count": 1,
+      "totalPriceWan": 1135.0,
+      "totalAreaPing": 28.196,
+      "avgUnitPriceWanPing": 40.254
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "category": "5年內成屋",
+      "buildingName": "鑫空樹",
+      "count": 1,
+      "totalPriceWan": 1205.002,
+      "totalAreaPing": 35.5831,
+      "avgUnitPriceWanPing": 33.864
+    },
+    {
       "month": "2026-10",
       "district": "仁武區",
       "category": "5年內成屋",
@@ -16458,6 +17362,46 @@
     },
     {
       "month": "2026-10",
+      "district": "鳳山區",
+      "category": "5年內成屋",
+      "buildingName": "晴森",
+      "count": 1,
+      "totalPriceWan": 1330.005,
+      "totalAreaPing": 35.819,
+      "avgUnitPriceWanPing": 37.131
+    },
+    {
+      "month": "2026-10",
+      "district": "橋頭區",
+      "category": "成屋",
+      "buildingName": "森花園",
+      "count": 2,
+      "totalPriceWan": 4030.002,
+      "totalAreaPing": 101.1681,
+      "avgUnitPriceWanPing": 39.835
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "category": "成屋",
+      "buildingName": "聚丰景",
+      "count": 1,
+      "totalPriceWan": 1135.0,
+      "totalAreaPing": 28.196,
+      "avgUnitPriceWanPing": 40.254
+    },
+    {
+      "month": "2026-10",
+      "district": "三民區",
+      "category": "成屋",
+      "buildingName": "鑫空樹",
+      "count": 1,
+      "totalPriceWan": 1205.002,
+      "totalAreaPing": 35.5831,
+      "avgUnitPriceWanPing": 33.864
+    },
+    {
+      "month": "2026-10",
       "district": "仁武區",
       "category": "成屋",
       "buildingName": "多城市II",
@@ -16475,12 +17419,22 @@
       "totalPriceWan": 1811.997,
       "totalAreaPing": 47.2082,
       "avgUnitPriceWanPing": 38.383
+    },
+    {
+      "month": "2026-10",
+      "district": "鳳山區",
+      "category": "成屋",
+      "buildingName": "晴森",
+      "count": 1,
+      "totalPriceWan": 1330.005,
+      "totalAreaPing": 35.819,
+      "avgUnitPriceWanPing": 37.131
     }
   ],
   "developerFirstSaleRankings": [],
   "developerFirstSaleMatchCount": 0,
   "developerFirstSaleRankingNote": "僅統計逐筆核實為建商完工後直接首售的成屋交易；不以屋齡、門牌或大量交屋推定首售，未核實者不納入。",
-  "communityMatchCount": 525,
-  "communityUnmatchedCount": 4910,
+  "communityMatchCount": 546,
+  "communityUnmatchedCount": 5109,
   "buildingRankingNote": "成屋社區排行只統計官方直接具名或經完整建物門牌人工核實的案件；未辨識社區不納入排名。"
 }

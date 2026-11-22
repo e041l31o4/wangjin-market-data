@@ -3,10 +3,10 @@
   "feedKind": "public_official_completed",
   "year": 2026,
   "source": "https://plvr.land.moi.gov.tw/DownloadOpenData",
-  "sourceDataUpdatedAt": "2026-11-12",
+  "sourceDataUpdatedAt": "2026-11-22",
   "totalProjects": 386,
-  "matchedPriceProjects": 86,
-  "includedTransactionCount": 478,
+  "matchedPriceProjects": 87,
+  "includedTransactionCount": 499,
   "importantNotes": [
     "只含今年成交。成交時屋齡限5年內。僅限已核對門牌且具官方追溯的樣本。",
     "社區歸屬不等於建商首售，也不代表全案所有門牌或全部成交。",
@@ -581,9 +581,9 @@
       "addressEvidenceSources": [
         "community_listing：https://market.591.com.tw/6013455/price?guide=1；核對記錄analysis/completed-home-evidence-round3.json；2026-10-18；僅此門牌；未認定建商首售"
       ],
-      "sourceRecordCount": 46,
+      "sourceRecordCount": 47,
       "excludedRecordCount": 0,
-      "officialIdentityCount": 46,
+      "officialIdentityCount": 47,
       "officialLocations": [
         "高雄市楠梓區監理南街１號三樓",
         "高雄市楠梓區監理南街１號二十三樓",
@@ -602,6 +602,7 @@
         "高雄市楠梓區監理南街１３號二十三樓",
         "高雄市楠梓區監理南街１３號二十四樓",
         "高雄市楠梓區監理南街１３號十一樓",
+        "高雄市楠梓區監理南街１３號十三樓",
         "高雄市楠梓區監理南街１３號十二樓",
         "高雄市楠梓區監理南街１３號十五樓",
         "高雄市楠梓區監理南街１３號十八樓",
@@ -636,10 +637,10 @@
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 46,
+      "transactionCount": 47,
       "latestTransactionDate": "2026-10-03",
       "latestUnitPriceWanPing": 38.38,
-      "averageUnitPriceWanPing": 39.04,
+      "averageUnitPriceWanPing": 39.03,
       "minUnitPriceWanPing": 32.05,
       "maxUnitPriceWanPing": 49.0,
       "latestDayMinUnitPriceWanPing": 38.38,
@@ -2955,23 +2956,25 @@
       "addressEvidenceSources": [
         "project_listing：https://newhouse.591.com.tw/137525/detail；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 3,
+      "sourceRecordCount": 5,
       "excludedRecordCount": 1,
-      "officialIdentityCount": 2,
+      "officialIdentityCount": 4,
       "officialLocations": [
+        "高雄市左營區重文街４０號二樓",
         "高雄市左營區重文街４０號二樓之２",
+        "高雄市左營區重文街４０號十三樓之１",
         "高雄市左營區重文街４０號十樓"
       ],
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 2,
+      "transactionCount": 4,
       "latestTransactionDate": "2026-09-22",
       "latestUnitPriceWanPing": 37.78,
-      "averageUnitPriceWanPing": 39.17,
+      "averageUnitPriceWanPing": 39.33,
       "minUnitPriceWanPing": 37.78,
-      "maxUnitPriceWanPing": 40.56,
+      "maxUnitPriceWanPing": 40.98,
       "latestDayMinUnitPriceWanPing": 37.78,
       "latestDayMaxUnitPriceWanPing": 37.78
     },
@@ -4480,11 +4483,12 @@
       "addressEvidenceSources": [
         "project_listing：https://newhouse.591.com.tw/119749?s=t；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 5,
+      "sourceRecordCount": 6,
       "excludedRecordCount": 1,
-      "officialIdentityCount": 4,
+      "officialIdentityCount": 5,
       "officialLocations": [
         "高雄市三民區延慶街１７６號九樓之６",
+        "高雄市三民區延慶街１７６號十七樓之２",
         "高雄市三民區延慶街１７６號十七樓之５",
         "高雄市三民區延慶街１７６號十四樓之２",
         "高雄市三民區延慶街１７６號四樓之５"
@@ -4493,14 +4497,14 @@
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 4,
-      "latestTransactionDate": "2026-07-30",
-      "latestUnitPriceWanPing": 39.52,
-      "averageUnitPriceWanPing": 37.77,
+      "transactionCount": 5,
+      "latestTransactionDate": "2026-08-01",
+      "latestUnitPriceWanPing": 40.38,
+      "averageUnitPriceWanPing": 38.29,
       "minUnitPriceWanPing": 33.19,
       "maxUnitPriceWanPing": 41.5,
-      "latestDayMinUnitPriceWanPing": 39.52,
-      "latestDayMaxUnitPriceWanPing": 39.52
+      "latestDayMinUnitPriceWanPing": 40.38,
+      "latestDayMaxUnitPriceWanPing": 40.38
     },
     {
       "projectId": "134",
@@ -4519,11 +4523,13 @@
       "addressEvidenceSources": [
         "project_listing：https://newhouse.591.com.tw/137457；2026-10-18核對完整門牌；僅社區歸屬；未認定建商首售"
       ],
-      "sourceRecordCount": 3,
+      "sourceRecordCount": 5,
       "excludedRecordCount": 0,
-      "officialIdentityCount": 3,
+      "officialIdentityCount": 5,
       "officialLocations": [
+        "高雄市三民區河北二路１１３號三樓之５",
         "高雄市三民區河北二路１１３號五樓之２",
+        "高雄市三民區河北二路１１３號五樓之５",
         "高雄市三民區河北二路１１３號十七樓之１",
         "高雄市三民區河北二路１１３號十三樓之１"
       ],
@@ -4531,14 +4537,14 @@
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 3,
-      "latestTransactionDate": "2026-05-08",
-      "latestUnitPriceWanPing": 36.86,
-      "averageUnitPriceWanPing": 37.14,
-      "minUnitPriceWanPing": 35.34,
+      "transactionCount": 5,
+      "latestTransactionDate": "2026-09-21",
+      "latestUnitPriceWanPing": 32.78,
+      "averageUnitPriceWanPing": 35.24,
+      "minUnitPriceWanPing": 32.0,
       "maxUnitPriceWanPing": 39.21,
-      "latestDayMinUnitPriceWanPing": 36.86,
-      "latestDayMaxUnitPriceWanPing": 36.86
+      "latestDayMinUnitPriceWanPing": 32.78,
+      "latestDayMaxUnitPriceWanPing": 32.78
     },
     {
       "projectId": "135",
@@ -4916,12 +4922,14 @@
       "addressEvidenceSources": [
         "project_listing：https://newhouse.591.com.tw/138441；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 6,
+      "sourceRecordCount": 8,
       "excludedRecordCount": 0,
-      "officialIdentityCount": 6,
+      "officialIdentityCount": 8,
       "officialLocations": [
         "高雄市三民區正忠路３５５號七樓之５",
+        "高雄市三民區正忠路３５５號九樓之１",
         "高雄市三民區正忠路３５５號九樓之２",
+        "高雄市三民區正忠路３５５號五樓之３",
         "高雄市三民區正忠路３５５號十一樓之２",
         "高雄市三民區正忠路３５５號十三樓之２",
         "高雄市三民區正忠路３５５號十樓之２",
@@ -4931,14 +4939,14 @@
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 6,
-      "latestTransactionDate": "2026-09-26",
-      "latestUnitPriceWanPing": 45.92,
-      "averageUnitPriceWanPing": 43.11,
-      "minUnitPriceWanPing": 40.61,
+      "transactionCount": 8,
+      "latestTransactionDate": "2026-10-17",
+      "latestUnitPriceWanPing": 40.25,
+      "averageUnitPriceWanPing": 42.37,
+      "minUnitPriceWanPing": 40.03,
       "maxUnitPriceWanPing": 47.63,
-      "latestDayMinUnitPriceWanPing": 45.92,
-      "latestDayMaxUnitPriceWanPing": 45.92
+      "latestDayMinUnitPriceWanPing": 40.25,
+      "latestDayMaxUnitPriceWanPing": 40.25
     },
     {
       "projectId": "145",
@@ -4957,14 +4965,15 @@
       "addressEvidenceSources": [
         "project_listing：https://newhouse.591.com.tw/134596/dynamic；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 8,
+      "sourceRecordCount": 9,
       "excludedRecordCount": 0,
-      "officialIdentityCount": 8,
+      "officialIdentityCount": 9,
       "officialLocations": [
         "高雄市三民區大豐二路２２５號二十一樓之１３",
         "高雄市三民區大豐二路２２５號二十三樓之１３",
         "高雄市三民區大豐二路２２５號二十五樓之８",
         "高雄市三民區大豐二路２２５號二十八樓之９",
+        "高雄市三民區大豐二路２２５號十一樓之１０",
         "高雄市三民區大豐二路２２５號十一樓之１５",
         "高雄市三民區大豐二路２２５號十一樓之６",
         "高雄市三民區大豐二路２２５號十三樓之１３",
@@ -4974,14 +4983,14 @@
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 8,
-      "latestTransactionDate": "2026-08-10",
-      "latestUnitPriceWanPing": 38.65,
-      "averageUnitPriceWanPing": 38.78,
+      "transactionCount": 9,
+      "latestTransactionDate": "2026-09-23",
+      "latestUnitPriceWanPing": 39.15,
+      "averageUnitPriceWanPing": 38.82,
       "minUnitPriceWanPing": 33.66,
       "maxUnitPriceWanPing": 41.31,
-      "latestDayMinUnitPriceWanPing": 38.65,
-      "latestDayMaxUnitPriceWanPing": 38.65
+      "latestDayMinUnitPriceWanPing": 39.15,
+      "latestDayMaxUnitPriceWanPing": 39.15
     },
     {
       "projectId": "146",
@@ -5034,24 +5043,26 @@
       "addressEvidenceSources": [
         "project_listing：https://newhouse.591.com.tw/136725/detail；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 3,
+      "sourceRecordCount": 5,
       "excludedRecordCount": 2,
-      "officialIdentityCount": 1,
+      "officialIdentityCount": 3,
       "officialLocations": [
+        "高雄市三民區大和街２５號七樓之７",
+        "高雄市三民區大和街２５號八樓之７",
         "高雄市三民區大和街２５號十三樓之７"
       ],
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 1,
-      "latestTransactionDate": "2026-08-10",
-      "latestUnitPriceWanPing": 48.58,
-      "averageUnitPriceWanPing": 48.58,
-      "minUnitPriceWanPing": 48.58,
+      "transactionCount": 3,
+      "latestTransactionDate": "2026-09-05",
+      "latestUnitPriceWanPing": 38.56,
+      "averageUnitPriceWanPing": 41.71,
+      "minUnitPriceWanPing": 38.0,
       "maxUnitPriceWanPing": 48.58,
-      "latestDayMinUnitPriceWanPing": 48.58,
-      "latestDayMaxUnitPriceWanPing": 48.58
+      "latestDayMinUnitPriceWanPing": 38.56,
+      "latestDayMaxUnitPriceWanPing": 38.56
     },
     {
       "projectId": "148",
@@ -5203,24 +5214,25 @@
       "addressEvidenceSources": [
         "project_listing：https://newhouse.591.com.tw/129941；2026-10-29核對建案名稱與基地門牌；僅社區歸屬；未認定建商首售"
       ],
-      "sourceRecordCount": 1,
+      "sourceRecordCount": 2,
       "excludedRecordCount": 0,
-      "officialIdentityCount": 1,
+      "officialIdentityCount": 2,
       "officialLocations": [
+        "高雄市三民區民族一路２１８號二十四樓之３",
         "高雄市三民區民族一路２１８號十五樓之１"
       ],
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 1,
-      "latestTransactionDate": "2026-09-12",
-      "latestUnitPriceWanPing": 38.26,
-      "averageUnitPriceWanPing": 38.26,
-      "minUnitPriceWanPing": 38.26,
+      "transactionCount": 2,
+      "latestTransactionDate": "2026-10-02",
+      "latestUnitPriceWanPing": 33.86,
+      "averageUnitPriceWanPing": 36.06,
+      "minUnitPriceWanPing": 33.86,
       "maxUnitPriceWanPing": 38.26,
-      "latestDayMinUnitPriceWanPing": 38.26,
-      "latestDayMaxUnitPriceWanPing": 38.26
+      "latestDayMinUnitPriceWanPing": 33.86,
+      "latestDayMaxUnitPriceWanPing": 33.86
     },
     {
       "projectId": "153",
@@ -9283,30 +9295,32 @@
       "addressEvidenceSources": [
         "project_listing：https://newhouse.591.com.tw/132925/detail；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 8,
+      "sourceRecordCount": 10,
       "excludedRecordCount": 1,
-      "officialIdentityCount": 7,
+      "officialIdentityCount": 9,
       "officialLocations": [
         "高雄市小港區宏平路４３３號七樓之７",
         "高雄市小港區宏平路４３３號三樓之１",
         "高雄市小港區宏平路４３３號三樓之１６",
         "高雄市小港區宏平路４３３號三樓之７",
+        "高雄市小港區宏平路４３３號二樓之１",
         "高雄市小港區宏平路４３３號二樓之１６",
         "高雄市小港區宏平路４３３號十八樓之１５",
+        "高雄市小港區宏平路４３３號十六樓之１０",
         "高雄市小港區宏平路４３３號十六樓之８"
       ],
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 7,
-      "latestTransactionDate": "2026-07-08",
-      "latestUnitPriceWanPing": 26.98,
-      "averageUnitPriceWanPing": 26.21,
+      "transactionCount": 9,
+      "latestTransactionDate": "2026-09-29",
+      "latestUnitPriceWanPing": 27.61,
+      "averageUnitPriceWanPing": 26.02,
       "minUnitPriceWanPing": 23.01,
       "maxUnitPriceWanPing": 27.84,
-      "latestDayMinUnitPriceWanPing": 26.98,
-      "latestDayMaxUnitPriceWanPing": 26.98
+      "latestDayMinUnitPriceWanPing": 27.61,
+      "latestDayMaxUnitPriceWanPing": 27.61
     },
     {
       "projectId": "278",
@@ -9703,24 +9717,25 @@
       "addressEvidenceSources": [
         "project_listing：https://newhouse.591.com.tw/135654；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 1,
+      "sourceRecordCount": 2,
       "excludedRecordCount": 0,
-      "officialIdentityCount": 1,
+      "officialIdentityCount": 2,
       "officialLocations": [
-        "高雄市鳳山區中興街２號十二樓之１"
+        "高雄市鳳山區中興街２號十二樓之１",
+        "高雄市鳳山區中興街２號四樓之１"
       ],
       "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 1,
-      "latestTransactionDate": "2026-08-03",
-      "latestUnitPriceWanPing": 41.0,
-      "averageUnitPriceWanPing": 41.0,
-      "minUnitPriceWanPing": 41.0,
+      "transactionCount": 2,
+      "latestTransactionDate": "2026-10-07",
+      "latestUnitPriceWanPing": 37.13,
+      "averageUnitPriceWanPing": 39.06,
+      "minUnitPriceWanPing": 37.13,
       "maxUnitPriceWanPing": 41.0,
-      "latestDayMinUnitPriceWanPing": 41.0,
-      "latestDayMaxUnitPriceWanPing": 41.0
+      "latestDayMinUnitPriceWanPing": 37.13,
+      "latestDayMaxUnitPriceWanPing": 37.13
     },
     {
       "projectId": "291",
@@ -9843,15 +9858,16 @@
       "addressEvidenceSources": [
         "reviewed_external_source：https://w9.8dm.tw/；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 8,
+      "sourceRecordCount": 9,
       "excludedRecordCount": 1,
-      "officialIdentityCount": 7,
+      "officialIdentityCount": 8,
       "officialLocations": [
         "高雄市鳳山區經武路１４３號八樓之１",
         "高雄市鳳山區經武路１４３號六樓之２",
         "高雄市鳳山區經武路１４３號十三樓之５",
         "高雄市鳳山區經武路１４３號十二樓之１",
         "高雄市鳳山區經武路１４３號十二樓之５",
+        "高雄市鳳山區經武路１４３號十二樓之６",
         "高雄市鳳山區經武路１４３號十樓之１",
         "高雄市鳳山區經武路１４３號十樓之６"
       ],
@@ -9859,14 +9875,14 @@
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 7,
-      "latestTransactionDate": "2026-08-12",
-      "latestUnitPriceWanPing": 36.98,
-      "averageUnitPriceWanPing": 37.0,
-      "minUnitPriceWanPing": 36.36,
+      "transactionCount": 8,
+      "latestTransactionDate": "2026-08-19",
+      "latestUnitPriceWanPing": 34.47,
+      "averageUnitPriceWanPing": 36.69,
+      "minUnitPriceWanPing": 34.47,
       "maxUnitPriceWanPing": 39.56,
-      "latestDayMinUnitPriceWanPing": 36.98,
-      "latestDayMaxUnitPriceWanPing": 36.98
+      "latestDayMinUnitPriceWanPing": 34.47,
+      "latestDayMaxUnitPriceWanPing": 34.47
     },
     {
       "projectId": "295",
@@ -10495,8 +10511,8 @@
       "transactionKind": "成屋",
       "ageCategory": "5年內成屋",
       "year": 2026,
-      "priceStatus": "pending_verification",
-      "matchingRule": null,
+      "priceStatus": "community_address_matched",
+      "matchingRule": "reviewed_exact_address_recent_completed_v1",
       "verifiedAddresses": [
         "勝愛街135號",
         "勝愛街137號",
@@ -10505,22 +10521,24 @@
       "addressEvidenceSources": [
         "reviewed_external_source：https://market.591.com.tw/5888586/price；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 0,
+      "sourceRecordCount": 1,
       "excludedRecordCount": 0,
-      "officialIdentityCount": 0,
-      "officialLocations": [],
-      "verificationSource": null,
+      "officialIdentityCount": 1,
+      "officialLocations": [
+        "高雄市鳳山區勝愛街１３７號九樓"
+      ],
+      "verificationSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": null,
-      "latestTransactionDate": null,
-      "latestUnitPriceWanPing": null,
-      "averageUnitPriceWanPing": null,
-      "minUnitPriceWanPing": null,
-      "maxUnitPriceWanPing": null,
-      "latestDayMinUnitPriceWanPing": null,
-      "latestDayMaxUnitPriceWanPing": null
+      "transactionCount": 1,
+      "latestTransactionDate": "2026-08-14",
+      "latestUnitPriceWanPing": 34.91,
+      "averageUnitPriceWanPing": 34.91,
+      "minUnitPriceWanPing": 34.91,
+      "maxUnitPriceWanPing": 34.91,
+      "latestDayMinUnitPriceWanPing": 34.91,
+      "latestDayMaxUnitPriceWanPing": 34.91
     },
     {
       "projectId": "314",
@@ -11694,9 +11712,9 @@
       "addressEvidenceSources": [
         "reviewed_external_source：https://market.591.com.tw/5917310/price?guide=1&id=5952314；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 9,
+      "sourceRecordCount": 10,
       "excludedRecordCount": 0,
-      "officialIdentityCount": 9,
+      "officialIdentityCount": 10,
       "officialLocations": [
         "高雄市仁武區北屋北街５７號七樓之２",
         "高雄市仁武區北屋北街５７號三樓之３",
@@ -11704,6 +11722,7 @@
         "高雄市仁武區北屋北街５７號六樓之６",
         "高雄市仁武區北屋北街５７號十一樓之２",
         "高雄市仁武區北屋北街５７號十三樓之９",
+        "高雄市仁武區北屋北街５７號十二樓之２",
         "高雄市仁武區北屋北街５７號十二樓之９",
         "高雄市仁武區北屋北街５７號十樓之３",
         "高雄市仁武區北屋北街５７號四樓之６"
@@ -11712,10 +11731,10 @@
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 9,
+      "transactionCount": 10,
       "latestTransactionDate": "2026-10-03",
       "latestUnitPriceWanPing": 30.64,
-      "averageUnitPriceWanPing": 32.27,
+      "averageUnitPriceWanPing": 32.16,
       "minUnitPriceWanPing": 29.55,
       "maxUnitPriceWanPing": 35.09,
       "latestDayMinUnitPriceWanPing": 30.64,
@@ -12644,10 +12663,11 @@
       "addressEvidenceSources": [
         "project_listing：https://market.591.com.tw/6536849/price?trans_type=1；2026-10-18逐案人工核對指定門牌；僅社區身分，非建商首售"
       ],
-      "sourceRecordCount": 59,
+      "sourceRecordCount": 62,
       "excludedRecordCount": 3,
-      "officialIdentityCount": 56,
+      "officialIdentityCount": 59,
       "officialLocations": [
+        "高雄市橋頭區經武路１０００號九樓",
         "高雄市橋頭區經武路１０００號二十一樓",
         "高雄市橋頭區經武路１０００號二十三樓",
         "高雄市橋頭區經武路１０００號二十二樓",
@@ -12685,11 +12705,13 @@
         "高雄市橋頭區經武路１０３２號三樓",
         "高雄市橋頭區經武路１０３２號二十一樓",
         "高雄市橋頭區經武路１０３２號二十三樓",
+        "高雄市橋頭區經武路１０３２號二十二樓",
         "高雄市橋頭區經武路１０３２號二十四樓",
         "高雄市橋頭區經武路１０３２號二十樓",
         "高雄市橋頭區經武路１０３２號二樓",
         "高雄市橋頭區經武路１０３２號八樓",
         "高雄市橋頭區經武路１０３２號六樓",
+        "高雄市橋頭區經武路１０３２號十七樓",
         "高雄市橋頭區經武路１０３２號十九樓",
         "高雄市橋頭區經武路１０３２號十五樓",
         "高雄市橋頭區經武路１０３２號十樓",
@@ -12709,14 +12731,14 @@
       "verifiedOn": null,
       "reviewedBy": null,
       "developerFirstSaleVerified": false,
-      "transactionCount": 56,
-      "latestTransactionDate": "2026-08-20",
-      "latestUnitPriceWanPing": 40.26,
-      "averageUnitPriceWanPing": 39.19,
+      "transactionCount": 59,
+      "latestTransactionDate": "2026-10-11",
+      "latestUnitPriceWanPing": 40.23,
+      "averageUnitPriceWanPing": 39.23,
       "minUnitPriceWanPing": 34.38,
       "maxUnitPriceWanPing": 46.6,
-      "latestDayMinUnitPriceWanPing": 40.26,
-      "latestDayMaxUnitPriceWanPing": 40.26
+      "latestDayMinUnitPriceWanPing": 40.23,
+      "latestDayMaxUnitPriceWanPing": 40.23
     },
     {
       "projectId": "379",

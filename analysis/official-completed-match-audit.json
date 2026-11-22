@@ -1,5 +1,5 @@
 {
-  "sourceDataUpdatedAt": "2026-11-12",
+  "sourceDataUpdatedAt": "2026-11-22",
   "projects": [
     {
       "projectId": "1",
@@ -121,8 +121,8 @@
     },
     {
       "projectId": "17",
-      "sourceRecords": 46,
-      "includedRecords": 46,
+      "sourceRecords": 47,
+      "includedRecords": 47,
       "reasons": []
     },
     {
@@ -639,8 +639,8 @@
     },
     {
       "projectId": "86",
-      "sourceRecords": 3,
-      "includedRecords": 2,
+      "sourceRecords": 5,
+      "includedRecords": 4,
       "reasons": [
         "not_within_five_years_or_unknown_completion"
       ]
@@ -1009,16 +1009,16 @@
     },
     {
       "projectId": "133",
-      "sourceRecords": 5,
-      "includedRecords": 4,
+      "sourceRecords": 6,
+      "includedRecords": 5,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
     },
     {
       "projectId": "134",
-      "sourceRecords": 3,
-      "includedRecords": 3,
+      "sourceRecords": 5,
+      "includedRecords": 5,
       "reasons": []
     },
     {
@@ -1087,14 +1087,14 @@
     },
     {
       "projectId": "144",
-      "sourceRecords": 6,
-      "includedRecords": 6,
+      "sourceRecords": 8,
+      "includedRecords": 8,
       "reasons": []
     },
     {
       "projectId": "145",
-      "sourceRecords": 8,
-      "includedRecords": 8,
+      "sourceRecords": 9,
+      "includedRecords": 9,
       "reasons": []
     },
     {
@@ -1107,8 +1107,8 @@
     },
     {
       "projectId": "147",
-      "sourceRecords": 3,
-      "includedRecords": 1,
+      "sourceRecords": 5,
+      "includedRecords": 3,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
@@ -1147,8 +1147,8 @@
     },
     {
       "projectId": "152",
-      "sourceRecords": 1,
-      "includedRecords": 1,
+      "sourceRecords": 2,
+      "includedRecords": 2,
       "reasons": []
     },
     {
@@ -2114,8 +2114,8 @@
     },
     {
       "projectId": "277",
-      "sourceRecords": 8,
-      "includedRecords": 7,
+      "sourceRecords": 10,
+      "includedRecords": 9,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
@@ -2216,8 +2216,8 @@
     },
     {
       "projectId": "290",
-      "sourceRecords": 1,
-      "includedRecords": 1,
+      "sourceRecords": 2,
+      "includedRecords": 2,
       "reasons": []
     },
     {
@@ -2244,8 +2244,8 @@
     },
     {
       "projectId": "294",
-      "sourceRecords": 8,
-      "includedRecords": 7,
+      "sourceRecords": 9,
+      "includedRecords": 8,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
@@ -2384,11 +2384,9 @@
     },
     {
       "projectId": "313",
-      "sourceRecords": 0,
-      "includedRecords": 0,
-      "reasons": [
-        "no_traceable_recent_reviewed_sample"
-      ]
+      "sourceRecords": 1,
+      "includedRecords": 1,
+      "reasons": []
     },
     {
       "projectId": "314",
@@ -2666,8 +2664,8 @@
     },
     {
       "projectId": "350",
-      "sourceRecords": 9,
-      "includedRecords": 9,
+      "sourceRecords": 10,
+      "includedRecords": 10,
       "reasons": []
     },
     {
@@ -2884,8 +2882,8 @@
     },
     {
       "projectId": "378",
-      "sourceRecords": 59,
-      "includedRecords": 56,
+      "sourceRecords": 62,
+      "includedRecords": 59,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
