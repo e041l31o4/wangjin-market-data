@@ -1,5 +1,5 @@
 {
-  "sourceDataUpdatedAt": "2026-11-22",
+  "sourceDataUpdatedAt": "2026-12-03",
   "projects": [
     {
       "projectId": "1",
@@ -193,11 +193,9 @@
     },
     {
       "projectId": "27",
-      "sourceRecords": 0,
-      "includedRecords": 0,
-      "reasons": [
-        "no_traceable_recent_reviewed_sample"
-      ]
+      "sourceRecords": 1,
+      "includedRecords": 1,
+      "reasons": []
     },
     {
       "projectId": "28",
@@ -575,8 +573,8 @@
     },
     {
       "projectId": "77",
-      "sourceRecords": 14,
-      "includedRecords": 14,
+      "sourceRecords": 15,
+      "includedRecords": 15,
       "reasons": []
     },
     {
@@ -819,8 +817,8 @@
     },
     {
       "projectId": "109",
-      "sourceRecords": 3,
-      "includedRecords": 2,
+      "sourceRecords": 4,
+      "includedRecords": 3,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
@@ -1031,8 +1029,8 @@
     },
     {
       "projectId": "136",
-      "sourceRecords": 9,
-      "includedRecords": 7,
+      "sourceRecords": 10,
+      "includedRecords": 8,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
@@ -1087,14 +1085,14 @@
     },
     {
       "projectId": "144",
-      "sourceRecords": 8,
-      "includedRecords": 8,
+      "sourceRecords": 9,
+      "includedRecords": 9,
       "reasons": []
     },
     {
       "projectId": "145",
-      "sourceRecords": 9,
-      "includedRecords": 9,
+      "sourceRecords": 12,
+      "includedRecords": 12,
       "reasons": []
     },
     {
@@ -1147,8 +1145,8 @@
     },
     {
       "projectId": "152",
-      "sourceRecords": 2,
-      "includedRecords": 2,
+      "sourceRecords": 4,
+      "includedRecords": 4,
       "reasons": []
     },
     {
@@ -1337,8 +1335,8 @@
     },
     {
       "projectId": "176",
-      "sourceRecords": 4,
-      "includedRecords": 3,
+      "sourceRecords": 5,
+      "includedRecords": 4,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
@@ -1351,8 +1349,8 @@
     },
     {
       "projectId": "178",
-      "sourceRecords": 7,
-      "includedRecords": 7,
+      "sourceRecords": 8,
+      "includedRecords": 8,
       "reasons": []
     },
     {
@@ -1531,8 +1529,8 @@
     },
     {
       "projectId": "203",
-      "sourceRecords": 4,
-      "includedRecords": 2,
+      "sourceRecords": 6,
+      "includedRecords": 4,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
@@ -1791,8 +1789,8 @@
     },
     {
       "projectId": "236",
-      "sourceRecords": 8,
-      "includedRecords": 8,
+      "sourceRecords": 9,
+      "includedRecords": 9,
       "reasons": []
     },
     {
@@ -2044,8 +2042,8 @@
     },
     {
       "projectId": "268",
-      "sourceRecords": 26,
-      "includedRecords": 24,
+      "sourceRecords": 29,
+      "includedRecords": 27,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
@@ -2288,11 +2286,9 @@
     },
     {
       "projectId": "300",
-      "sourceRecords": 0,
-      "includedRecords": 0,
-      "reasons": [
-        "no_traceable_recent_reviewed_sample"
-      ]
+      "sourceRecords": 1,
+      "includedRecords": 1,
+      "reasons": []
     },
     {
       "projectId": "301",
@@ -2318,8 +2314,8 @@
     },
     {
       "projectId": "304",
-      "sourceRecords": 4,
-      "includedRecords": 4,
+      "sourceRecords": 5,
+      "includedRecords": 5,
       "reasons": []
     },
     {
@@ -2384,8 +2380,8 @@
     },
     {
       "projectId": "313",
-      "sourceRecords": 1,
-      "includedRecords": 1,
+      "sourceRecords": 2,
+      "includedRecords": 2,
       "reasons": []
     },
     {
@@ -2664,8 +2660,8 @@
     },
     {
       "projectId": "350",
-      "sourceRecords": 10,
-      "includedRecords": 10,
+      "sourceRecords": 11,
+      "includedRecords": 11,
       "reasons": []
     },
     {
@@ -2678,8 +2674,8 @@
     },
     {
       "projectId": "352",
-      "sourceRecords": 43,
-      "includedRecords": 35,
+      "sourceRecords": 45,
+      "includedRecords": 37,
       "reasons": [
         "missing_or_conflicting_official_provenance"
       ]
