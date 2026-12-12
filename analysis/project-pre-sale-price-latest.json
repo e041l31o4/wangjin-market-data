@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "data/project_transactions.json",
-  "sourceDataUpdatedAt": "2026-12-12",
+  "sourceDataUpdatedAt": "2026-12-13",
   "coverageMonths": [
     "2026-01",
     "2026-02",
@@ -3064,7 +3064,7 @@
       "transactionFingerprint": "ed3ccfce36324b2df2571e2a47ac950ab1a2c2f07509adadfd44a402c6c5ac99",
       "aliasCandidateTransactionCount": 0,
       "latestTransactionDate": "2026-10-26",
-      "latestUnitPriceWanPing": 51.21,
+      "latestUnitPriceWanPing": 49.7,
       "averageUnitPriceWanPing": 46.2,
       "minUnitPriceWanPing": 42.38,
       "maxUnitPriceWanPing": 51.21,
