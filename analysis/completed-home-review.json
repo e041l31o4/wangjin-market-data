@@ -1,10 +1,10 @@
 {
   "year": 2026,
   "completedProjectCount": 244,
-  "officialCompletedTransactionCount": 5958,
+  "officialCompletedTransactionCount": 6213,
   "statusCounts": {
-    "address_candidate_needs_evidence": 2,
-    "no_exact_address_sample": 53,
+    "address_candidate_needs_evidence": 3,
+    "no_exact_address_sample": 52,
     "registry_needs_full_address": 9,
     "verified_community_address": 180
   },
@@ -1736,12 +1736,24 @@
       "candidateAddresses": [
         "大學南路168號"
       ],
-      "transactionCountAtAddress": 1,
-      "verifiedCommunityTransactionCount": 1,
-      "traceableRecentTransactionCount": 1,
+      "transactionCountAtAddress": 2,
+      "verifiedCommunityTransactionCount": 2,
+      "traceableRecentTransactionCount": 2,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
+        {
+          "transactionId": "04040ea8b95ad415d77f9c5b",
+          "officialTransactionId": "RPXQMLTKIILGFEE86DA",
+          "date": "2026-09-29",
+          "completedAt": "2025-08-29",
+          "officialLocation": "高雄市楠梓區大學南路１６８號十四樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 396
+        },
         {
           "transactionId": "cf74acfc7e253196318fa7ca",
           "officialTransactionId": "RPWQMLTKIILGFEE76DA",
@@ -3281,12 +3293,24 @@
       "candidateAddresses": [
         "美術東五路82號"
       ],
-      "transactionCountAtAddress": 1,
-      "verifiedCommunityTransactionCount": 1,
+      "transactionCountAtAddress": 2,
+      "verifiedCommunityTransactionCount": 2,
       "traceableRecentTransactionCount": 0,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
+        {
+          "transactionId": "168b1c118a4b859ec754515c",
+          "officialTransactionId": "RPQNMLSKJILGFAE08DA",
+          "date": "2026-10-15",
+          "completedAt": "2013-07-23",
+          "officialLocation": "高雄市鼓山區美術東五路８２號十一樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": false,
+          "communityAddressVerified": true,
+          "ageDays": 4832
+        },
         {
           "transactionId": "34f116bdf89de9b70b84b550",
           "officialTransactionId": "RPROMLOKIILGFAE77DA",
@@ -4431,9 +4455,9 @@
         "敦化街5號",
         "敦化街7號"
       ],
-      "transactionCountAtAddress": 10,
-      "verifiedCommunityTransactionCount": 10,
-      "traceableRecentTransactionCount": 10,
+      "transactionCountAtAddress": 11,
+      "verifiedCommunityTransactionCount": 11,
+      "traceableRecentTransactionCount": 11,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
@@ -4460,6 +4484,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 352
+        },
+        {
+          "transactionId": "61dc1d32fcd96235d70e2872",
+          "officialTransactionId": "RPSPMLNLJILGFDE38DA",
+          "date": "2026-08-15",
+          "completedAt": "2025-06-03",
+          "officialLocation": "高雄市三民區敦化街７號三樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 438
         },
         {
           "transactionId": "747b5f9d82745890977d1163",
@@ -4572,9 +4608,9 @@
       "candidateAddresses": [
         "德旺街198號"
       ],
-      "transactionCountAtAddress": 7,
-      "verifiedCommunityTransactionCount": 7,
-      "traceableRecentTransactionCount": 6,
+      "transactionCountAtAddress": 8,
+      "verifiedCommunityTransactionCount": 8,
+      "traceableRecentTransactionCount": 7,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
@@ -4601,6 +4637,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 452
+        },
+        {
+          "transactionId": "3bb860c003fdef297f317208",
+          "officialTransactionId": "RPTNMLNJJILGFDE08DA",
+          "date": "2026-09-04",
+          "completedAt": "2025-04-01",
+          "officialLocation": "高雄市三民區德旺街１９８號十樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 521
         },
         {
           "transactionId": "668f392e63c56181a4bac0b8",
@@ -5293,12 +5341,24 @@
       "candidateAddresses": [
         "民族一路218號"
       ],
-      "transactionCountAtAddress": 4,
-      "verifiedCommunityTransactionCount": 4,
-      "traceableRecentTransactionCount": 4,
+      "transactionCountAtAddress": 5,
+      "verifiedCommunityTransactionCount": 5,
+      "traceableRecentTransactionCount": 5,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
+        {
+          "transactionId": "105ceb49db64e139b5353747",
+          "officialTransactionId": "RPTOMLKKJILGFDE97DA",
+          "date": "2026-08-11",
+          "completedAt": "2026-04-01",
+          "officialLocation": "高雄市三民區民族一路２１８號十樓之１０",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 132
+        },
         {
           "transactionId": "40a0d70fb257a311e77907cb",
           "officialTransactionId": "RPROMLTLIILGFDE68DA",
@@ -6969,12 +7029,25 @@
       "candidateAddresses": [
         "中華五路790號"
       ],
-      "transactionCountAtAddress": 0,
-      "verifiedCommunityTransactionCount": 0,
-      "traceableRecentTransactionCount": 0,
+      "transactionCountAtAddress": 1,
+      "verifiedCommunityTransactionCount": 1,
+      "traceableRecentTransactionCount": 1,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
-      "transactions": []
+      "transactions": [
+        {
+          "transactionId": "3896185640505bb03556813c",
+          "officialTransactionId": "RPTOMLOLJILGFCE38DA",
+          "date": "2026-08-07",
+          "completedAt": "2022-05-23",
+          "officialLocation": "高雄市前鎮區中華五路７９０號２０樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 1537
+        }
+      ]
     },
     {
       "projectId": "239",
@@ -7315,17 +7388,30 @@
       "district": "前鎮區",
       "registryAddress": "廣西路155號",
       "addressKey": "廣西路155號",
-      "status": "no_exact_address_sample",
+      "status": "address_candidate_needs_evidence",
       "verifiedAddresses": [],
       "candidateAddresses": [
         "廣西路155號"
       ],
-      "transactionCountAtAddress": 0,
+      "transactionCountAtAddress": 1,
       "verifiedCommunityTransactionCount": 0,
-      "traceableRecentTransactionCount": 0,
+      "traceableRecentTransactionCount": 1,
       "communityMappingVerified": false,
       "developerFirstSaleVerified": false,
-      "transactions": []
+      "transactions": [
+        {
+          "transactionId": "7f403bb99f222c39461cfd55",
+          "officialTransactionId": "RPPOMLSKJILGFCE28DA",
+          "date": "2026-10-21",
+          "completedAt": "2026-06-29",
+          "officialLocation": "高雄市前鎮區廣西路１５５號七樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": false,
+          "ageDays": 114
+        }
+      ]
     },
     {
       "projectId": "254",
@@ -7448,9 +7534,9 @@
         "宏平路666號",
         "宏平路668號"
       ],
-      "transactionCountAtAddress": 29,
-      "verifiedCommunityTransactionCount": 29,
-      "traceableRecentTransactionCount": 27,
+      "transactionCountAtAddress": 33,
+      "verifiedCommunityTransactionCount": 33,
+      "traceableRecentTransactionCount": 31,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
@@ -7503,6 +7589,18 @@
           "ageDays": 310
         },
         {
+          "transactionId": "28ed8be7765d95c809195a93",
+          "officialTransactionId": "RPVNMLRJIILGFCE48DA",
+          "date": "2026-09-20",
+          "completedAt": "2025-04-21",
+          "officialLocation": "高雄市小港區宏平路６６６號十一樓之２",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 517
+        },
+        {
           "transactionId": "2c4ff9200247d979be920736",
           "officialTransactionId": "RPRNMLRJIILGFCE08DA",
           "date": "2026-09-19",
@@ -7537,6 +7635,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 441
+        },
+        {
+          "transactionId": "2ff3af5690264a07efeac21c",
+          "officialTransactionId": "RPTNMLLJIILGFCE67DA",
+          "date": "2026-09-29",
+          "completedAt": "2025-04-21",
+          "officialLocation": "高雄市小港區宏平路６６８號七樓之５",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 526
         },
         {
           "transactionId": "3559a4f913da34e035760ca1",
@@ -7731,6 +7841,30 @@
           "ageDays": 432
         },
         {
+          "transactionId": "b7ba5512708354caf63beecc",
+          "officialTransactionId": "RPUOMLRKJILGFCE68DA",
+          "date": "2026-09-20",
+          "completedAt": "2025-04-21",
+          "officialLocation": "高雄市小港區宏平路６６８號十一樓之３",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 517
+        },
+        {
+          "transactionId": "bd0bef50d7950e751c2cdfec",
+          "officialTransactionId": "RPXNMLMKIILGFCE28DA",
+          "date": "2026-10-09",
+          "completedAt": "2025-04-21",
+          "officialLocation": "高雄市小港區宏平路６６８號十三樓之６",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 536
+        },
+        {
           "transactionId": "d08f6e2bbcfed4880f7a91d0",
           "officialTransactionId": null,
           "date": "2026-06-25",
@@ -7907,9 +8041,9 @@
         "松園六路123號",
         "松園六路75號"
       ],
-      "transactionCountAtAddress": 14,
-      "verifiedCommunityTransactionCount": 14,
-      "traceableRecentTransactionCount": 12,
+      "transactionCountAtAddress": 15,
+      "verifiedCommunityTransactionCount": 15,
+      "traceableRecentTransactionCount": 13,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
@@ -7996,6 +8130,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 350
+        },
+        {
+          "transactionId": "8578af67ba5a0e1137119c83",
+          "officialTransactionId": "RPWNMLRKJILGFCE78DA",
+          "date": "2026-09-30",
+          "completedAt": "2025-08-29",
+          "officialLocation": "高雄市小港區松園六路１２１號十五樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 397
         },
         {
           "transactionId": "8a4c0e2d8419c6de5f7bd83f",
@@ -8167,9 +8313,9 @@
       "candidateAddresses": [
         "宏平路433號"
       ],
-      "transactionCountAtAddress": 10,
-      "verifiedCommunityTransactionCount": 10,
-      "traceableRecentTransactionCount": 9,
+      "transactionCountAtAddress": 11,
+      "verifiedCommunityTransactionCount": 11,
+      "traceableRecentTransactionCount": 10,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
@@ -8244,6 +8390,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 155
+        },
+        {
+          "transactionId": "af07df0c51a8ea8b47ff3f7e",
+          "officialTransactionId": "RPWNMLTJJILGFCE88DA",
+          "date": "2026-06-22",
+          "completedAt": "2026-02-12",
+          "officialLocation": "高雄市小港區宏平路４３３號二樓之７",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 130
         },
         {
           "transactionId": "b3285a798a5692a22fbf9c0d",
@@ -9568,9 +9726,9 @@
         "球場路129號",
         "球場路139號"
       ],
-      "transactionCountAtAddress": 3,
-      "verifiedCommunityTransactionCount": 3,
-      "traceableRecentTransactionCount": 3,
+      "transactionCountAtAddress": 4,
+      "verifiedCommunityTransactionCount": 4,
+      "traceableRecentTransactionCount": 4,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
@@ -9585,6 +9743,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 373
+        },
+        {
+          "transactionId": "727d6326f6a9c6fb8ceff7c3",
+          "officialTransactionId": "RPQOMLNLJILGFIE58DA",
+          "date": "2026-10-27",
+          "completedAt": "2025-01-23",
+          "officialLocation": "高雄市鳥松區球場路１３９號二樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 642
         },
         {
           "transactionId": "744a41cd8fa6332ab8bc409d",
@@ -9920,9 +10090,9 @@
       "candidateAddresses": [
         "北屋北街57號"
       ],
-      "transactionCountAtAddress": 11,
-      "verifiedCommunityTransactionCount": 11,
-      "traceableRecentTransactionCount": 11,
+      "transactionCountAtAddress": 12,
+      "verifiedCommunityTransactionCount": 12,
+      "traceableRecentTransactionCount": 12,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
@@ -9997,6 +10167,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 564
+        },
+        {
+          "transactionId": "b752029bc95137e22acee612",
+          "officialTransactionId": "RPOPMLMKJILGFIE28DA",
+          "date": "2026-10-04",
+          "completedAt": "2024-12-24",
+          "officialLocation": "高雄市仁武區北屋北街５７號五樓之６",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 649
         },
         {
           "transactionId": "bb383b7a9e248cc6758424d5",
@@ -10109,9 +10291,9 @@
         "赤德街96號",
         "赤德街98號"
       ],
-      "transactionCountAtAddress": 45,
-      "verifiedCommunityTransactionCount": 45,
-      "traceableRecentTransactionCount": 37,
+      "transactionCountAtAddress": 48,
+      "verifiedCommunityTransactionCount": 48,
+      "traceableRecentTransactionCount": 40,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
@@ -10294,6 +10476,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 284
+        },
+        {
+          "transactionId": "57837bf9dc61b9652ad6d746",
+          "officialTransactionId": "RPVNMLTJJILGFIE76DA",
+          "date": "2026-10-13",
+          "completedAt": "2025-08-01",
+          "officialLocation": "高雄市仁武區赤德街８６號六樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 438
         },
         {
           "transactionId": "582c5c99e1d44fc99855bbd2",
@@ -10488,6 +10682,18 @@
           "ageDays": 205
         },
         {
+          "transactionId": "a68268d1e352c839df67ea82",
+          "officialTransactionId": "RPUNMLRKJILGFIE56DA",
+          "date": "2026-10-28",
+          "completedAt": "2025-08-01",
+          "officialLocation": "高雄市仁武區赤德街９８號十九樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 453
+        },
+        {
           "transactionId": "a876d55c92954416fa7aa957",
           "officialTransactionId": null,
           "date": "2026-07-22",
@@ -10606,6 +10812,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 387
+        },
+        {
+          "transactionId": "d37bf1f7d468f8ae804d8315",
+          "officialTransactionId": "RPRNMLRKJILGFIE88DA",
+          "date": "2026-10-15",
+          "completedAt": "2025-08-01",
+          "officialLocation": "高雄市仁武區赤德街８６號二樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 440
         },
         {
           "transactionId": "da4a4abca85d6a755a637d7b",
@@ -11021,9 +11239,9 @@
         "經武路1036號",
         "經武路1038號"
       ],
-      "transactionCountAtAddress": 62,
-      "verifiedCommunityTransactionCount": 62,
-      "traceableRecentTransactionCount": 59,
+      "transactionCountAtAddress": 68,
+      "verifiedCommunityTransactionCount": 68,
+      "traceableRecentTransactionCount": 65,
       "communityMappingVerified": true,
       "developerFirstSaleVerified": false,
       "transactions": [
@@ -11050,6 +11268,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 152
+        },
+        {
+          "transactionId": "0881631c53e0054f2d70b450",
+          "officialTransactionId": "RPQNMLTKJILGFFE68DA",
+          "date": "2026-11-02",
+          "completedAt": "2026-01-12",
+          "officialLocation": "高雄市橋頭區經武路１００８號二十三樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 294
         },
         {
           "transactionId": "0e8bffac51c85f76a7c92e69",
@@ -11124,6 +11354,18 @@
           "ageDays": 105
         },
         {
+          "transactionId": "285ed9c328dd6f23a34019d0",
+          "officialTransactionId": "RPXNMLPLJILGFFE09DA",
+          "date": "2026-10-24",
+          "completedAt": "2026-01-12",
+          "officialLocation": "高雄市橋頭區經武路１０３８號三樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 285
+        },
+        {
           "transactionId": "28ab401e664d560cc54d8bf3",
           "officialTransactionId": "RPQOMLMJPHLGFFE48DA",
           "date": "2026-06-06",
@@ -11146,6 +11388,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 64
+        },
+        {
+          "transactionId": "2ca0f23ec5ccf8f23951763c",
+          "officialTransactionId": "RPWNMLPLJILGFFE98DA",
+          "date": "2026-09-26",
+          "completedAt": "2026-01-12",
+          "officialLocation": "高雄市橋頭區經武路１０３８號二樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 257
         },
         {
           "transactionId": "33de0ce37d1931baa319e923",
@@ -11182,6 +11436,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 131
+        },
+        {
+          "transactionId": "3fb51c085007865b8afb9e65",
+          "officialTransactionId": "RPPNMLKMIILGFFE77DA",
+          "date": "2026-10-09",
+          "completedAt": "2026-01-12",
+          "officialLocation": "高雄市橋頭區經武路１０３２號十六樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 270
         },
         {
           "transactionId": "41d50d1fcf827585110f3020",
@@ -11326,6 +11592,18 @@
           "withinFiveYears": true,
           "communityAddressVerified": true,
           "ageDays": 191
+        },
+        {
+          "transactionId": "6002e2f69573cca32201ee17",
+          "officialTransactionId": "RPVNMLPLJILGFFE88DA",
+          "date": "2026-07-25",
+          "completedAt": "2026-01-12",
+          "officialLocation": "高雄市橋頭區經武路１００８號九樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 194
         },
         {
           "transactionId": "63982e98caaf092ec2b4b66f",
@@ -11652,6 +11930,18 @@
           "ageDays": 73
         },
         {
+          "transactionId": "d569039d2f57941ed1768994",
+          "officialTransactionId": "RPRNMLRJIILGFFE38DA",
+          "date": "2026-07-12",
+          "completedAt": "2026-01-12",
+          "officialLocation": "高雄市橋頭區經武路１０３２號七樓",
+          "officialSource": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+          "traceable": true,
+          "withinFiveYears": true,
+          "communityAddressVerified": true,
+          "ageDays": 181
+        },
+        {
           "transactionId": "dbe0f07c53dc8cca61202314",
           "officialTransactionId": "RPSNMLNLPHLGFFE88DA",
           "date": "2026-07-05",
@@ -11911,5 +12201,5 @@
       "transactions": []
     }
   ],
-  "sourceDataUpdatedAt": "2026-12-03"
+  "sourceDataUpdatedAt": "2026-12-12"
 }

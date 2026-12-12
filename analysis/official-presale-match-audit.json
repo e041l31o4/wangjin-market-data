@@ -1,5 +1,5 @@
 {
-  "sourceDataUpdatedAt": "2026-12-03",
+  "sourceDataUpdatedAt": "2026-12-12",
   "projects": [
     {
       "projectId": "1",
@@ -692,8 +692,8 @@
       "name": "一靚",
       "district": "楠梓區",
       "kind": "預售屋",
-      "sourceRecords": 68,
-      "includedRecords": 67,
+      "sourceRecords": 71,
+      "includedRecords": 70,
       "candidateOfficialLocations": [
         "高雄市楠梓區大學二十三街及二十六街口"
       ],
@@ -718,8 +718,8 @@
       "name": "遠雄蘴靚",
       "district": "楠梓區",
       "kind": "預售屋",
-      "sourceRecords": 50,
-      "includedRecords": 48,
+      "sourceRecords": 53,
+      "includedRecords": 51,
       "candidateOfficialLocations": [
         "高雄市楠梓區惠正街128號旁"
       ],
@@ -1168,7 +1168,7 @@
       "name": "京城文學苑2",
       "district": "左營區",
       "kind": "預售屋",
-      "sourceRecords": 22,
+      "sourceRecords": 23,
       "includedRecords": 0,
       "candidateOfficialLocations": [
         "高雄市左營區文學路",
@@ -1483,8 +1483,8 @@
       "name": "國揚鉑御",
       "district": "鼓山區",
       "kind": "預售屋",
-      "sourceRecords": 77,
-      "includedRecords": 75,
+      "sourceRecords": 80,
+      "includedRecords": 78,
       "candidateOfficialLocations": [
         "高雄市鼓山區龍中段194地號"
       ],
@@ -1871,8 +1871,8 @@
       "name": "峰蘊",
       "district": "三民區",
       "kind": "預售屋",
-      "sourceRecords": 23,
-      "includedRecords": 22,
+      "sourceRecords": 24,
+      "includedRecords": 23,
       "candidateOfficialLocations": [
         "高雄市三民區九如一路"
       ],
@@ -1947,8 +1947,8 @@
       "name": "UNI",
       "district": "三民區",
       "kind": "預售屋",
-      "sourceRecords": 20,
-      "includedRecords": 20,
+      "sourceRecords": 22,
+      "includedRecords": 22,
       "candidateOfficialLocations": [
         "高雄市三民區中華二路157巷"
       ],
@@ -1971,8 +1971,8 @@
       "name": "城揚Twin S",
       "district": "三民區",
       "kind": "預售屋",
-      "sourceRecords": 14,
-      "includedRecords": 14,
+      "sourceRecords": 15,
+      "includedRecords": 15,
       "candidateOfficialLocations": [
         "高雄市三民區灣華段301地號"
       ],
@@ -1995,8 +1995,8 @@
       "name": "和築豐彩",
       "district": "三民區",
       "kind": "預售屋",
-      "sourceRecords": 51,
-      "includedRecords": 51,
+      "sourceRecords": 52,
+      "includedRecords": 52,
       "candidateOfficialLocations": [
         "高雄市三民區鼎山街"
       ],
@@ -2007,8 +2007,8 @@
       "name": "國泰明誠",
       "district": "三民區",
       "kind": "預售屋",
-      "sourceRecords": 62,
-      "includedRecords": 62,
+      "sourceRecords": 63,
+      "includedRecords": 63,
       "candidateOfficialLocations": [
         "高雄市三民區明誠一路鼎山街202巷口"
       ],
@@ -2043,8 +2043,8 @@
       "name": "中川月亮灣",
       "district": "三民區",
       "kind": "預售屋",
-      "sourceRecords": 26,
-      "includedRecords": 24,
+      "sourceRecords": 29,
+      "includedRecords": 27,
       "candidateOfficialLocations": [
         "高雄市三民區遼寧三街"
       ],
@@ -2093,8 +2093,8 @@
       "name": "慶旺美都高峰會",
       "district": "三民區",
       "kind": "預售屋",
-      "sourceRecords": 15,
-      "includedRecords": 15,
+      "sourceRecords": 16,
+      "includedRecords": 16,
       "candidateOfficialLocations": [
         "高雄市三民區德勝街、德旺街"
       ],
@@ -2577,8 +2577,8 @@
       "name": "郡都大成",
       "district": "苓雅區",
       "kind": "預售屋",
-      "sourceRecords": 68,
-      "includedRecords": 68,
+      "sourceRecords": 69,
+      "includedRecords": 69,
       "candidateOfficialLocations": [
         "高雄市苓雅區成功一路"
       ],
@@ -2589,8 +2589,8 @@
       "name": "御上立騰",
       "district": "苓雅區",
       "kind": "預售屋",
-      "sourceRecords": 28,
-      "includedRecords": 28,
+      "sourceRecords": 29,
+      "includedRecords": 29,
       "candidateOfficialLocations": [
         "高雄市苓雅區安樂路與安樂路1巷"
       ],
@@ -2721,8 +2721,8 @@
       "name": "豐邑TOP+",
       "district": "前金區",
       "kind": "預售屋",
-      "sourceRecords": 5,
-      "includedRecords": 5,
+      "sourceRecords": 7,
+      "includedRecords": 7,
       "candidateOfficialLocations": [
         "高雄市前金區七賢二路394號"
       ],
@@ -3141,8 +3141,8 @@
       "name": "亞灣205",
       "district": "前鎮區",
       "kind": "預售屋",
-      "sourceRecords": 303,
-      "includedRecords": 289,
+      "sourceRecords": 314,
+      "includedRecords": 300,
       "candidateOfficialLocations": [
         "高雄市前鎮區經貿段五小段8地號"
       ],
@@ -3155,8 +3155,8 @@
       "name": "夢安庭",
       "district": "前鎮區",
       "kind": "預售屋",
-      "sourceRecords": 22,
-      "includedRecords": 21,
+      "sourceRecords": 24,
+      "includedRecords": 23,
       "candidateOfficialLocations": [
         "高雄市前鎮區前鎮街135巷"
       ],
@@ -3385,8 +3385,8 @@
       "name": "春虹星綻",
       "district": "小港區",
       "kind": "預售屋",
-      "sourceRecords": 14,
-      "includedRecords": 14,
+      "sourceRecords": 15,
+      "includedRecords": 15,
       "candidateOfficialLocations": [
         "高雄市小港區店鎮段138地號"
       ],
@@ -3913,8 +3913,8 @@
       "name": "吉隆森暘",
       "district": "鳳山區",
       "kind": "預售屋",
-      "sourceRecords": 11,
-      "includedRecords": 8,
+      "sourceRecords": 13,
+      "includedRecords": 10,
       "candidateOfficialLocations": [
         "高雄市鳳山區頂庄路 復華一街路口"
       ],
@@ -3927,20 +3927,20 @@
       "name": "鑫美",
       "district": "鳳山區",
       "kind": "預售屋",
-      "sourceRecords": 0,
-      "includedRecords": 0,
-      "candidateOfficialLocations": [],
-      "reasons": [
-        "no_exact_official_sample"
-      ]
+      "sourceRecords": 6,
+      "includedRecords": 6,
+      "candidateOfficialLocations": [
+        "高雄市鳳山區經武路與建國路一段"
+      ],
+      "reasons": []
     },
     {
       "projectId": "326",
       "name": "上揚森活",
       "district": "鳳山區",
       "kind": "預售屋",
-      "sourceRecords": 6,
-      "includedRecords": 6,
+      "sourceRecords": 11,
+      "includedRecords": 11,
       "candidateOfficialLocations": [
         "高雄市鳳山區高鳳一路77巷旁"
       ],
@@ -4433,8 +4433,8 @@
       "name": "佳鋐雄湛",
       "district": "仁武區",
       "kind": "預售屋",
-      "sourceRecords": 14,
-      "includedRecords": 11,
+      "sourceRecords": 15,
+      "includedRecords": 12,
       "candidateOfficialLocations": [
         "高雄市仁武區赤仁路62巷"
       ],
@@ -4639,8 +4639,8 @@
       "name": "世界學",
       "district": "橋頭區",
       "kind": "預售屋",
-      "sourceRecords": 19,
-      "includedRecords": 18,
+      "sourceRecords": 22,
+      "includedRecords": 21,
       "candidateOfficialLocations": [
         "高雄市橋頭區橋新三路"
       ],
